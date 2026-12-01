@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.hello",
+  "name": "Hello Folio",
+  "version": "1.1.0",
+  "abi": {
+    "major": 1,
+    "minor": 0
+  },
+  "target": "esp32s31",
+  "boards": [
+    "metalio-470"
+  ],
+  "entry": "app_main",
+  "size": 2400,
+  "sha256": "6a870aaa0dfab518ad2c1e73c67ea3e0f24a99322cd1e7bc80ace14ca8be5eca",
+  "permissions": []
+}

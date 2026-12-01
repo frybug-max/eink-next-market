@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "name": "eink-next development market",
+  "generated": "2026-12-01T11:41:39Z",
+  "apps": [
+    {
+      "id": "dev.einknext.hello",
+      "name": "Hello Folio",
+      "summary": "第一个原生应用示例",
+      "description": "演示 ABI 1.0：绘图、触摸、按键和退出。",
+      "publisher": "eink-next",
+      "category": "工具",
+      "releases": [
+        {
+          "version": "1.1.0",
+          "target": "esp32s31",
+          "abi": {
+            "major": 1,
+            "minor": 0
+          },
+          "boards": [
+            "metalio-470"
+          ],
+          "size": 2400,
+          "sha256": "6a870aaa0dfab518ad2c1e73c67ea3e0f24a99322cd1e7bc80ace14ca8be5eca",
+          "permissions": [],
+          "url": "packages/dev.einknext.hello/1.1.0/esp32s31.elf",
+          "manifest": "packages/dev.einknext.hello/1.1.0/esp32s31.manifest.json"
+        }
+      ]
+    }
+  ]
+}

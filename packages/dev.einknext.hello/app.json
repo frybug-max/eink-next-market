@@ -1,0 +1,8 @@
+{
+  "id": "dev.einknext.hello",
+  "name": "Hello Folio",
+  "summary": "第一个原生应用示例",
+  "description": "演示 ABI 1.0：绘图、触摸、按键和退出。",
+  "publisher": "eink-next",
+  "category": "工具"
+}
