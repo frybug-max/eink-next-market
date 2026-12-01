@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.hello",
+  "name": "Hello Folio",
+  "version": "1.2.0",
+  "abi": {
+    "major": 1,
+    "minor": 1
+  },
+  "target": "esp32s3",
+  "boards": [
+    "metalio-397"
+  ],
+  "entry": "app_main",
+  "size": 5032,
+  "sha256": "a12179cc9744d7167414178696a3280998fa069bc7eea276955c7a100b04fe8d",
+  "permissions": [
+    "network",
+    "private_storage",
+    "shared_files"
+  ]
+}

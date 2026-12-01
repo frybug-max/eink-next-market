@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-01T19:44:22Z",
+  "generated": "2026-12-01T19:50:44Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -11,6 +11,28 @@
       "publisher": "eink-next",
       "category": "工具",
       "releases": [
+        {
+          "version": "1.2.0",
+          "target": "esp32s3",
+          "abi": {
+            "major": 1,
+            "minor": 1
+          },
+          "boards": [
+            "metalio-397"
+          ],
+          "size": 5032,
+          "sha256": "a12179cc9744d7167414178696a3280998fa069bc7eea276955c7a100b04fe8d",
+          "permissions": [
+            "network",
+            "private_storage",
+            "shared_files"
+          ],
+          "url": "packages/dev.einknext.hello/1.2.0/esp32s3.elf",
+          "manifest": "packages/dev.einknext.hello/1.2.0/esp32s3.manifest.json",
+          "signature": "packages/dev.einknext.hello/1.2.0/esp32s3.manifest.sig",
+          "notes": "计数在退出后保留；音量+ 联网测试、音量− 列出 SD 卡文件，用来演示权限申请。"
+        },
         {
           "version": "1.2.0",
           "target": "esp32s31",
