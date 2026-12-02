@@ -1,0 +1,8 @@
+{
+  "id": "dev.einknext.sketch",
+  "name": "速写板",
+  "summary": "用手指在屏幕上画画，演示跟手模式",
+  "description": "演示 ABI 1.3 跟手模式：笔画几乎实时出现在屏幕上。顶部可清空画面，也可关掉跟手模式对比速度。",
+  "publisher": "eink-next",
+  "category": "工具"
+}
