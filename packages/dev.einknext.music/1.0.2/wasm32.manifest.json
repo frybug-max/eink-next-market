@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.music",
+  "name": "音乐",
+  "version": "1.0.2",
+  "abi": {
+    "major": 1,
+    "minor": 5
+  },
+  "target": "wasm32",
+  "boards": [
+    "*"
+  ],
+  "entry": "app_main",
+  "size": 10833,
+  "sha256": "3092e23da77c8e97bfff86be4fc3c12bc77c5887123eed32f1b54db2e32a3900",
+  "permissions": [
+    "audio",
+    "keys"
+  ],
+  "keys": [
+    "next",
+    "previous",
+    "volume_down",
+    "volume_up"
+  ],
+  "icon": {
+    "symbol": "music_note"
+  }
+}
