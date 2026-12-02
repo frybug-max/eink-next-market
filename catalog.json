@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-02T04:32:48Z",
+  "generated": "2026-12-02T06:03:29Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -11,6 +11,60 @@
       "publisher": "eink-next",
       "category": "工具",
       "releases": [
+        {
+          "version": "1.3.5",
+          "target": "esp32s3",
+          "abi": {
+            "major": 1,
+            "minor": 4
+          },
+          "boards": [
+            "metalio-397"
+          ],
+          "size": 9128,
+          "sha256": "0ba63f64ac96732ed7c4f64f290cde32ba3a8fa5f6608ef834efdc97bc46f9e3",
+          "permissions": [
+            "frontlight",
+            "keys",
+            "network",
+            "private_storage",
+            "shared_files",
+            "vibration"
+          ],
+          "url": "packages/dev.einknext.hello/1.3.5/esp32s3.elf",
+          "manifest": "packages/dev.einknext.hello/1.3.5/esp32s3.manifest.json",
+          "signature": "packages/dev.einknext.hello/1.3.5/esp32s3.manifest.sig",
+          "entitlements": "packages/dev.einknext.hello/1.3.5/esp32s3.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.hello/1.3.5/esp32s3.entitlements.sig",
+          "notes": "长按电源键，在弹出的菜单中选择“退出”离开应用"
+        },
+        {
+          "version": "1.3.5",
+          "target": "esp32s31",
+          "abi": {
+            "major": 1,
+            "minor": 4
+          },
+          "boards": [
+            "metalio-470"
+          ],
+          "size": 9212,
+          "sha256": "3443948ce01624871a25fde85d950edeba78005f6d43ae35f7e1e3eedc941a07",
+          "permissions": [
+            "frontlight",
+            "keys",
+            "network",
+            "private_storage",
+            "shared_files",
+            "vibration"
+          ],
+          "url": "packages/dev.einknext.hello/1.3.5/esp32s31.elf",
+          "manifest": "packages/dev.einknext.hello/1.3.5/esp32s31.manifest.json",
+          "signature": "packages/dev.einknext.hello/1.3.5/esp32s31.manifest.sig",
+          "entitlements": "packages/dev.einknext.hello/1.3.5/esp32s31.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.hello/1.3.5/esp32s31.entitlements.sig",
+          "notes": "长按电源键，在弹出的菜单中选择“退出”离开应用"
+        },
         {
           "version": "1.3.2",
           "target": "esp32s3",
@@ -227,6 +281,28 @@
       "publisher": "eink-next",
       "category": "工具",
       "releases": [
+        {
+          "version": "1.1.4",
+          "target": "esp32s31",
+          "abi": {
+            "major": 1,
+            "minor": 4
+          },
+          "boards": [
+            "metalio-470"
+          ],
+          "size": 2752,
+          "sha256": "50e77d94b9bcc92c9d79a77f1c3af9304d67500e9f6efd36a31abc75b0fb5a49",
+          "permissions": [
+            "display_follow"
+          ],
+          "url": "packages/dev.einknext.sketch/1.1.4/esp32s31.elf",
+          "manifest": "packages/dev.einknext.sketch/1.1.4/esp32s31.manifest.json",
+          "signature": "packages/dev.einknext.sketch/1.1.4/esp32s31.manifest.sig",
+          "entitlements": "packages/dev.einknext.sketch/1.1.4/esp32s31.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.sketch/1.1.4/esp32s31.entitlements.sig",
+          "notes": "长按电源键，在弹出的菜单中选择“退出”离开应用"
+        },
         {
           "version": "1.1.1",
           "target": "esp32s31",
