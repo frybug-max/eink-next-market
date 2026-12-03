@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.sketch",
+  "name": "速写板",
+  "version": "1.3.0",
+  "abi": {
+    "major": 1,
+    "minor": 7
+  },
+  "target": "esp32s31",
+  "boards": [
+    "metalio-470"
+  ],
+  "entry": "app_main",
+  "size": 2940,
+  "sha256": "4e2679cc5fe2f4dda4cafa1d2bba0ed4c4ba7ae7c57ae8799855e84af25958f4",
+  "permissions": [
+    "display_follow"
+  ],
+  "icon": {
+    "symbol": "brush"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.sketch",
+  "name": "速写板",
+  "version": "1.3.0",
+  "abi": {
+    "major": 1,
+    "minor": 7
+  },
+  "target": "wasm32",
+  "boards": [
+    "*"
+  ],
+  "entry": "app_main",
+  "size": 1914,
+  "sha256": "387b172ae45e60f26f80565151bdbf8d2299b677e25677b7b7ebed9067817dc4",
+  "permissions": [
+    "display_follow"
+  ],
+  "icon": {
+    "symbol": "brush"
+  }
+}

@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"dev.einknext.hello","version":"1.5.0","target":"wasm32","sha256":"5c6d4978a70b41a7b5f26d19f5fee0cc222c773efc2ca9a7d22fd2d045fe89a2","entitlements":["shared_files"],"aot":{"esp32s31":"cb481972611e71976223ec587a39bd6af992365f581ee6715e391181677d1bab"}}
