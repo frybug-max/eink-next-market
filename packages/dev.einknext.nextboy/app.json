@@ -1,0 +1,8 @@
+{
+  "id": "dev.einknext.nextboy",
+  "name": "NextBoy",
+  "summary": "黑白 GB 掌机模拟器，墨水屏 60 帧",
+  "description": "在墨水屏上玩黑白 GB 游戏：画面放大 3 倍，用跟手模式的视频窗口直接驱动屏幕，每秒 60 帧。把 .gb 文件放进存储卡的 /Games/GB 文件夹即可。屏幕下方是方向键、A/B、SELECT/START，可两指同时按（方向 + 跳跃）；下一页键 = A，上一页键 = B，音量键调游戏音量。卡带存档每 5 秒自动保存。有残影时点右上角「清屏」。需要固件 ABI 1.6（2026-12-03 及以后的固件）。模拟内核：Peanut-GB 与 MiniGB APU（MIT 许可），思路来自 Wenting Zhang 的 PaperBoy。",
+  "publisher": "eink-next",
+  "category": "游戏"
+}

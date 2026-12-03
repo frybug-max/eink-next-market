@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"dev.einknext.nextboy","version":"1.0.0","target":"esp32s31","sha256":"7779edfadf7d2d441b997396646b66fd5b2fd5c9c628ede9f1d9fd70eb1b568e","entitlements":["display_follow","keep_awake","shared_files"]}
