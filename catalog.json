@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-03T15:36:20Z",
+  "generated": "2026-12-03T17:06:27Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -503,10 +503,41 @@
       "id": "dev.einknext.nextboy",
       "name": "NextBoy",
       "summary": "GB / GBC 掌机模拟器：即时存档、仿掌机外观、墨水屏 60 帧",
-      "description": "在墨水屏上玩黑白和彩色 GB 游戏（彩色以 10 级灰度显示）。画面放大 3 倍，用跟手模式的视频窗口驱动屏幕，每秒 60 帧。把 .gb / .gbc 文件放进存储卡的 /Games/GB 文件夹（可建子文件夹）。仿经典掌机的界面：十字键、A/B、SELECT/START 可两指同时按；下一页键 = A，上一页键 = B，音量键调音量，HOME 或「菜单」暂停。暂停菜单：4 个即时存档位（带画面缩略图）、读档、设置、重新开始；退出时自动存档，下次直接接着玩。设置（按游戏记住）：60/30 帧、灰度风格、声音、A/B 连发、按键震动；按住「快进」3 倍速。卡带存档自动保存，MBC3 时钟用设备时间。需要固件 ABI 1.6。模拟内核：Walnut-CGB、MiniGB APU（MIT），思路来自 Wenting Zhang 的 PaperBoy。",
+      "description": "在墨水屏上玩黑白和彩色 GB 游戏（彩色以 10 级灰度显示）。画面放大 3 倍，用跟手模式的视频窗口驱动屏幕，每秒 60 帧。把 .gb / .gbc 文件放进存储卡的 /Games/GB 文件夹（可建子文件夹）。仿经典掌机的界面：十字键、A/B、SELECT/START 可两指同时按；下一页键 = A，上一页键 = B，音量键调音量，HOME 或「菜单」暂停。暂停菜单：4 个即时存档位（带画面缩略图）、读档、设置、重新开始；退出时自动存档，下次直接接着玩。设置（按游戏记住）：60/30 帧、灰度风格、声音、A/B 连发、按键震动；按住「快进」3 倍速。卡带存档自动保存，MBC3 时钟用设备时间。核心和画面放在片上内存（76 KB）里运行，更快；运行时 Wi-Fi 关闭以腾出内存。需要固件 ABI 1.8。模拟内核：Walnut-CGB、MiniGB APU（MIT），思路来自 Wenting Zhang 的 PaperBoy。",
       "publisher": "eink-next",
       "category": "游戏",
       "releases": [
+        {
+          "version": "1.3.0",
+          "target": "esp32s31",
+          "abi": {
+            "major": 1,
+            "minor": 8
+          },
+          "boards": [
+            "metalio-470"
+          ],
+          "size": 67564,
+          "sha256": "7e11e9ca379ebfd50248929919fb0ef158f270d0a7f920912b36756f0982e0c7",
+          "permissions": [
+            "audio",
+            "display_follow",
+            "keep_awake",
+            "keys",
+            "private_storage",
+            "shared_files",
+            "vibration"
+          ],
+          "url": "packages/dev.einknext.nextboy/1.3.0/esp32s31.elf",
+          "manifest": "packages/dev.einknext.nextboy/1.3.0/esp32s31.manifest.json",
+          "signature": "packages/dev.einknext.nextboy/1.3.0/esp32s31.manifest.sig",
+          "entitlements": "packages/dev.einknext.nextboy/1.3.0/esp32s31.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.nextboy/1.3.0/esp32s31.entitlements.sig",
+          "notes": "核心和画面放进片上内存（76 KB），运行时关闭 Wi-Fi 腾出内存，连续移动和场景切换更流畅；需要固件 ABI 1.8",
+          "icon": {
+            "symbol": "sports_esports"
+          }
+        },
         {
           "version": "1.2.1",
           "target": "esp32s31",

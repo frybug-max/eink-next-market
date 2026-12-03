@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.nextboy",
+  "name": "NextBoy",
+  "version": "1.3.0",
+  "abi": {
+    "major": 1,
+    "minor": 8
+  },
+  "target": "esp32s31",
+  "boards": [
+    "metalio-470"
+  ],
+  "entry": "app_main",
+  "size": 67564,
+  "sha256": "7e11e9ca379ebfd50248929919fb0ef158f270d0a7f920912b36756f0982e0c7",
+  "permissions": [
+    "audio",
+    "display_follow",
+    "keep_awake",
+    "keys",
+    "private_storage",
+    "shared_files",
+    "vibration"
+  ],
+  "keys": [
+    "home",
+    "next",
+    "previous",
+    "volume_down",
+    "volume_up"
+  ],
+  "memory": {
+    "internalKb": 76
+  },
+  "icon": {
+    "symbol": "sports_esports"
+  }
+}
