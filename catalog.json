@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-03T17:06:27Z",
+  "generated": "2026-12-04T02:01:22Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -434,11 +434,42 @@
     {
       "id": "dev.einknext.music",
       "name": "音乐",
-      "summary": "播放存储卡 /Music 里的 MP3 和 WAV",
-      "description": "把 MP3 或 WAV 放进存储卡的 /Music 文件夹（可以分子文件夹）即可播放。支持暂停、拖动进度、上一首/下一首、音量，以及顺序、单曲循环、随机三种模式。翻页键切歌，音量键调音量。播放时应用不会因闲置被关闭；退出应用即停止播放。",
+      "summary": "官方音乐播放器：专辑封面、歌词、歌单、定时关闭、断点续播",
+      "description": "播放存储卡 /Music 里的 MP3 和 WAV（可按 歌手/专辑 分文件夹）。媒体库分 歌曲、专辑（封面网格）、歌手、文件夹、歌单；读取 ID3 标签（含 GBK 编码的中文标签），没有标签时从文件名和文件夹推断。正在播放：大封面（内嵌封面或文件夹里的 cover.jpg/folder.jpg）、同步歌词（同名 .lrc，支持 GBK）、拖动进度、随机、列表循环/单曲循环、收藏、音量、定时关闭（15–90 分钟或播完这首）、播放队列（下一首播放、加入队列）。歌单：我的收藏、最近播放、最常播放和存储卡上的 .m3u。退出时记住队列和进度，下次接着播。翻页键在列表里翻页、在正在播放里切歌（列表里长按切歌），音量键调音量。需要固件 ABI 1.7。",
       "publisher": "eink-next",
       "category": "生活",
       "releases": [
+        {
+          "version": "2.0.0",
+          "target": "wasm32",
+          "abi": {
+            "major": 1,
+            "minor": 7
+          },
+          "boards": [
+            "*"
+          ],
+          "size": 144248,
+          "sha256": "e600a3326feb35a23f7b67e3a58c9efa3b88c805f295f3313c6bac0f382d5910",
+          "permissions": [
+            "audio",
+            "keys",
+            "private_storage",
+            "shared_files"
+          ],
+          "url": "packages/dev.einknext.music/2.0.0/wasm32.wasm",
+          "manifest": "packages/dev.einknext.music/2.0.0/wasm32.manifest.json",
+          "signature": "packages/dev.einknext.music/2.0.0/wasm32.manifest.sig",
+          "entitlements": "packages/dev.einknext.music/2.0.0/wasm32.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.music/2.0.0/wasm32.entitlements.sig",
+          "notes": "全新的官方音乐播放器：专辑封面、同步歌词、歌手/专辑/文件夹/歌单浏览、收藏与播放统计、播放队列、定时关闭、断点续播；界面全新设计，响应更快",
+          "aot": {
+            "esp32s31": "packages/dev.einknext.music/2.0.0/esp32s31.aot"
+          },
+          "icon": {
+            "symbol": "music_note"
+          }
+        },
         {
           "version": "1.1.0",
           "target": "wasm32",
