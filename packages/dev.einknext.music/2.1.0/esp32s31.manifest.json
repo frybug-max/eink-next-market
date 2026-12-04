@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "id": "dev.einknext.music",
   "name": "音乐",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "abi": {
     "major": 1,
     "minor": 7
   },
-  "target": "wasm32",
+  "target": "esp32s31",
   "boards": [
-    "*"
+    "metalio-470"
   ],
   "entry": "app_main",
-  "size": 144248,
-  "sha256": "e600a3326feb35a23f7b67e3a58c9efa3b88c805f295f3313c6bac0f382d5910",
+  "size": 132256,
+  "sha256": "c84deb6c773c4d64ef57b3a90da6264715d4898e71a279705be3aa51f24d16c2",
   "permissions": [
     "audio",
     "keys",

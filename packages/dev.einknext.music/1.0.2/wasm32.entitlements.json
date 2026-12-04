@@ -1,1 +1,0 @@
-{"schemaVersion":1,"id":"dev.einknext.music","version":"1.0.2","target":"wasm32","sha256":"3092e23da77c8e97bfff86be4fc3c12bc77c5887123eed32f1b54db2e32a3900","entitlements":[],"aot":{"esp32s31":"8576a384ff6894eef74bbfa47efcde702b6e9f67f13f5f18b17505e11db95c99"}}
