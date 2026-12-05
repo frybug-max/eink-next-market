@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.music",
+  "name": "音乐",
+  "version": "2.1.1",
+  "abi": {
+    "major": 1,
+    "minor": 7
+  },
+  "target": "esp32s31",
+  "boards": [
+    "metalio-470"
+  ],
+  "entry": "app_main",
+  "size": 132260,
+  "sha256": "ec9afe8bea041812e0f8771859f5487dbfd56080ae468190587f0067ccb5dc40",
+  "permissions": [
+    "audio",
+    "keys",
+    "private_storage",
+    "shared_files"
+  ],
+  "keys": [
+    "next",
+    "previous",
+    "volume_down",
+    "volume_up"
+  ],
+  "icon": {
+    "symbol": "music_note"
+  }
+}

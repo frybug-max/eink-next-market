@@ -1,0 +1,1 @@
+Now Playing refreshes the time every second and the progress bar every 10 s (less panel power while playing)

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-04T02:09:09Z",
+  "generated": "2026-12-05T03:28:25Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -439,6 +439,62 @@
       "publisher": "eink-next",
       "category": "生活",
       "releases": [
+        {
+          "version": "2.1.1",
+          "target": "esp32s3",
+          "abi": {
+            "major": 1,
+            "minor": 7
+          },
+          "boards": [
+            "metalio-397"
+          ],
+          "size": 132228,
+          "sha256": "4d48dd12fba00e7dbed61c79ff5ca0496827d77cdf22e211e9e9c2f760c4180f",
+          "permissions": [
+            "audio",
+            "keys",
+            "private_storage",
+            "shared_files"
+          ],
+          "url": "packages/dev.einknext.music/2.1.1/esp32s3.elf",
+          "manifest": "packages/dev.einknext.music/2.1.1/esp32s3.manifest.json",
+          "signature": "packages/dev.einknext.music/2.1.1/esp32s3.manifest.sig",
+          "entitlements": "packages/dev.einknext.music/2.1.1/esp32s3.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.music/2.1.1/esp32s3.entitlements.sig",
+          "notes": "Now Playing refreshes the time every second and the progress bar every 10 s (less panel power while playing)",
+          "icon": {
+            "symbol": "music_note"
+          }
+        },
+        {
+          "version": "2.1.1",
+          "target": "esp32s31",
+          "abi": {
+            "major": 1,
+            "minor": 7
+          },
+          "boards": [
+            "metalio-470"
+          ],
+          "size": 132260,
+          "sha256": "ec9afe8bea041812e0f8771859f5487dbfd56080ae468190587f0067ccb5dc40",
+          "permissions": [
+            "audio",
+            "keys",
+            "private_storage",
+            "shared_files"
+          ],
+          "url": "packages/dev.einknext.music/2.1.1/esp32s31.elf",
+          "manifest": "packages/dev.einknext.music/2.1.1/esp32s31.manifest.json",
+          "signature": "packages/dev.einknext.music/2.1.1/esp32s31.manifest.sig",
+          "entitlements": "packages/dev.einknext.music/2.1.1/esp32s31.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.music/2.1.1/esp32s31.entitlements.sig",
+          "notes": "Now Playing refreshes the time every second and the progress bar every 10 s (less panel power while playing)",
+          "icon": {
+            "symbol": "music_note"
+          }
+        },
         {
           "version": "2.1.0",
           "target": "esp32s3",
