@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-05T03:28:25Z",
+  "generated": "2026-12-05T03:28:55Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -462,7 +462,7 @@
           "signature": "packages/dev.einknext.music/2.1.1/esp32s3.manifest.sig",
           "entitlements": "packages/dev.einknext.music/2.1.1/esp32s3.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.music/2.1.1/esp32s3.entitlements.sig",
-          "notes": "Now Playing refreshes the time every second and the progress bar every 10 s (less panel power while playing)",
+          "notes": "正在播放页：时间每秒刷新、进度条每 10 秒刷新，播放时更省电",
           "icon": {
             "symbol": "music_note"
           }
@@ -490,7 +490,7 @@
           "signature": "packages/dev.einknext.music/2.1.1/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.music/2.1.1/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.music/2.1.1/esp32s31.entitlements.sig",
-          "notes": "Now Playing refreshes the time every second and the progress bar every 10 s (less panel power while playing)",
+          "notes": "正在播放页：时间每秒刷新、进度条每 10 秒刷新，播放时更省电",
           "icon": {
             "symbol": "music_note"
           }
