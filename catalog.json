@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-05T03:28:55Z",
+  "generated": "2026-12-06T14:44:01Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -10,6 +10,19 @@
       "description": "演示 ABI 1.2：绘图、16 级灰度、触摸、按键、定时器、时间与电量、振动和前光、私有存储，以及联网和共享文件权限的申请。",
       "publisher": "eink-next",
       "category": "工具",
+      "channel": "",
+      "rating": {
+        "average": 4.3,
+        "count": 6,
+        "stars": [
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        "test": true
+      },
       "releases": [
         {
           "version": "1.5.0",
@@ -32,10 +45,16 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.hello/1.5.0/esp32s3.elf",
-          "manifest": "packages/dev.einknext.hello/1.5.0/esp32s3.manifest.json",
+          "manifest": "packages/dev.einknext.hello/1.5.0/shot1.bin",
           "signature": "packages/dev.einknext.hello/1.5.0/esp32s3.manifest.sig",
           "entitlements": "packages/dev.einknext.hello/1.5.0/esp32s3.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.hello/1.5.0/esp32s3.entitlements.sig",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.hello/1.5.0/shot1.bin",
+              "sha256": "4b968ff0d632abb64a41e9aa2a57024a729605174130834c716ecaa3155754db"
+            }
+          ],
           "notes": "适配 ABI 1.7：进入/退出生命周期接口（退出时由系统通知保存）",
           "icon": {
             "image": "packages/dev.einknext.hello/1.5.0/icon.bin",
@@ -63,10 +82,16 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.hello/1.5.0/esp32s31.elf",
-          "manifest": "packages/dev.einknext.hello/1.5.0/esp32s31.manifest.json",
+          "manifest": "packages/dev.einknext.hello/1.5.0/shot1.bin",
           "signature": "packages/dev.einknext.hello/1.5.0/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.hello/1.5.0/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.hello/1.5.0/esp32s31.entitlements.sig",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.hello/1.5.0/shot1.bin",
+              "sha256": "4b968ff0d632abb64a41e9aa2a57024a729605174130834c716ecaa3155754db"
+            }
+          ],
           "notes": "适配 ABI 1.7：进入/退出生命周期接口（退出时由系统通知保存）",
           "icon": {
             "image": "packages/dev.einknext.hello/1.5.0/icon.bin",
@@ -94,10 +119,16 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.hello/1.5.0/wasm32.wasm",
-          "manifest": "packages/dev.einknext.hello/1.5.0/wasm32.manifest.json",
+          "manifest": "packages/dev.einknext.hello/1.5.0/shot1.bin",
           "signature": "packages/dev.einknext.hello/1.5.0/wasm32.manifest.sig",
           "entitlements": "packages/dev.einknext.hello/1.5.0/wasm32.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.hello/1.5.0/wasm32.entitlements.sig",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.hello/1.5.0/shot1.bin",
+              "sha256": "4b968ff0d632abb64a41e9aa2a57024a729605174130834c716ecaa3155754db"
+            }
+          ],
           "notes": "适配 ABI 1.7：进入/退出生命周期接口（退出时由系统通知保存）",
           "aot": {
             "esp32s31": "packages/dev.einknext.hello/1.5.0/esp32s31.aot"
@@ -438,6 +469,19 @@
       "description": "播放存储卡 /Music 里的 MP3 和 WAV（可按 歌手/专辑 分文件夹）。媒体库分 歌曲、专辑（封面网格）、歌手、文件夹、歌单；读取 ID3 标签（含 GBK 编码的中文标签），没有标签时从文件名和文件夹推断。正在播放：大封面（内嵌封面或文件夹里的 cover.jpg/folder.jpg）、同步歌词（同名 .lrc，支持 GBK）、拖动进度、随机、列表循环/单曲循环、收藏、音量、定时关闭（15–90 分钟或播完这首）、播放队列（下一首播放、加入队列）。歌单：我的收藏、最近播放、最常播放和存储卡上的 .m3u。退出时记住队列和进度，下次接着播。翻页键在列表里翻页、在正在播放里切歌（列表里长按切歌），音量键调音量。原生应用。需要固件 ABI 1.7。",
       "publisher": "eink-next",
       "category": "生活",
+      "channel": "",
+      "rating": {
+        "average": 4.2,
+        "count": 25,
+        "stars": [
+          1,
+          0,
+          3,
+          9,
+          12
+        ],
+        "test": true
+      },
       "releases": [
         {
           "version": "2.1.1",
@@ -458,10 +502,16 @@
             "shared_files"
           ],
           "url": "packages/dev.einknext.music/2.1.1/esp32s3.elf",
-          "manifest": "packages/dev.einknext.music/2.1.1/esp32s3.manifest.json",
+          "manifest": "packages/dev.einknext.music/2.1.1/shot1.bin",
           "signature": "packages/dev.einknext.music/2.1.1/esp32s3.manifest.sig",
           "entitlements": "packages/dev.einknext.music/2.1.1/esp32s3.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.music/2.1.1/esp32s3.entitlements.sig",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.music/2.1.1/shot1.bin",
+              "sha256": "43d31957afafb9d5bd9aa4dd1f387420415ea359a751eb0305a1fac16b46259b"
+            }
+          ],
           "notes": "正在播放页：时间每秒刷新、进度条每 10 秒刷新，播放时更省电",
           "icon": {
             "symbol": "music_note"
@@ -486,10 +536,16 @@
             "shared_files"
           ],
           "url": "packages/dev.einknext.music/2.1.1/esp32s31.elf",
-          "manifest": "packages/dev.einknext.music/2.1.1/esp32s31.manifest.json",
+          "manifest": "packages/dev.einknext.music/2.1.1/shot1.bin",
           "signature": "packages/dev.einknext.music/2.1.1/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.music/2.1.1/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.music/2.1.1/esp32s31.entitlements.sig",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.music/2.1.1/shot1.bin",
+              "sha256": "43d31957afafb9d5bd9aa4dd1f387420415ea359a751eb0305a1fac16b46259b"
+            }
+          ],
           "notes": "正在播放页：时间每秒刷新、进度条每 10 秒刷新，播放时更省电",
           "icon": {
             "symbol": "music_note"
@@ -560,6 +616,19 @@
       "description": "在墨水屏上玩黑白和彩色 GB 游戏（彩色以 10 级灰度显示）。画面放大 3 倍，用跟手模式的视频窗口驱动屏幕，每秒 60 帧。把 .gb / .gbc 文件放进存储卡的 /Games/GB 文件夹（可建子文件夹）。仿经典掌机的界面：十字键、A/B、SELECT/START 可两指同时按；下一页键 = A，上一页键 = B，音量键调音量，HOME 或「菜单」暂停。暂停菜单：4 个即时存档位（带画面缩略图）、读档、设置、重新开始；退出时自动存档，下次直接接着玩。设置（按游戏记住）：60/30 帧、灰度风格、声音、A/B 连发、按键震动；按住「快进」3 倍速。卡带存档自动保存，MBC3 时钟用设备时间。核心和画面放在片上内存（76 KB）里运行，更快；运行时 Wi-Fi 关闭以腾出内存。需要固件 ABI 1.8。模拟内核：Walnut-CGB、MiniGB APU（MIT），思路来自 Wenting Zhang 的 PaperBoy。",
       "publisher": "eink-next",
       "category": "游戏",
+      "channel": "",
+      "rating": {
+        "average": 4.5,
+        "count": 32,
+        "stars": [
+          0,
+          1,
+          2,
+          8,
+          21
+        ],
+        "test": true
+      },
       "releases": [
         {
           "version": "1.3.0",
@@ -583,10 +652,20 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.nextboy/1.3.0/esp32s31.elf",
-          "manifest": "packages/dev.einknext.nextboy/1.3.0/esp32s31.manifest.json",
+          "manifest": "packages/dev.einknext.nextboy/1.3.0/shot2.bin",
           "signature": "packages/dev.einknext.nextboy/1.3.0/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.nextboy/1.3.0/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.nextboy/1.3.0/esp32s31.entitlements.sig",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.nextboy/1.3.0/shot1.bin",
+              "sha256": "5f373fe0be0addae78652ba1c29d87ebb2c19814135fbacf0340ee39dfdbc480"
+            },
+            {
+              "image": "packages/dev.einknext.nextboy/1.3.0/shot2.bin",
+              "sha256": "6cf1dbeb3474a6915f998761181a8f3ae9014908ebf37fee24da3447975c0638"
+            }
+          ],
           "notes": "核心和画面放进片上内存（76 KB），运行时关闭 Wi-Fi 腾出内存，连续移动和场景切换更流畅；需要固件 ABI 1.8",
           "icon": {
             "symbol": "sports_esports"
@@ -662,6 +741,19 @@
       "description": "演示 ABI 1.3 跟手模式：笔画几乎实时出现在屏幕上。顶部可清空画面，也可关掉跟手模式对比速度。",
       "publisher": "eink-next",
       "category": "工具",
+      "channel": "",
+      "rating": {
+        "average": 3.8,
+        "count": 17,
+        "stars": [
+          0,
+          2,
+          4,
+          6,
+          5
+        ],
+        "test": true
+      },
       "releases": [
         {
           "version": "1.3.0",
@@ -679,10 +771,16 @@
             "display_follow"
           ],
           "url": "packages/dev.einknext.sketch/1.3.0/esp32s31.elf",
-          "manifest": "packages/dev.einknext.sketch/1.3.0/esp32s31.manifest.json",
+          "manifest": "packages/dev.einknext.sketch/1.3.0/shot1.bin",
           "signature": "packages/dev.einknext.sketch/1.3.0/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.sketch/1.3.0/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.sketch/1.3.0/esp32s31.entitlements.sig",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.sketch/1.3.0/shot1.bin",
+              "sha256": "ff9ac311b4f25395949494e02dfa35bf48918a567431f16adfe4227951f72f04"
+            }
+          ],
           "notes": "适配 ABI 1.7：进入/退出生命周期接口（退出时由系统通知保存）",
           "icon": {
             "symbol": "brush"
@@ -704,10 +802,16 @@
             "display_follow"
           ],
           "url": "packages/dev.einknext.sketch/1.3.0/wasm32.wasm",
-          "manifest": "packages/dev.einknext.sketch/1.3.0/wasm32.manifest.json",
+          "manifest": "packages/dev.einknext.sketch/1.3.0/shot1.bin",
           "signature": "packages/dev.einknext.sketch/1.3.0/wasm32.manifest.sig",
           "entitlements": "packages/dev.einknext.sketch/1.3.0/wasm32.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.sketch/1.3.0/wasm32.entitlements.sig",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.sketch/1.3.0/shot1.bin",
+              "sha256": "ff9ac311b4f25395949494e02dfa35bf48918a567431f16adfe4227951f72f04"
+            }
+          ],
           "notes": "适配 ABI 1.7：进入/退出生命周期接口（退出时由系统通知保存）",
           "aot": {
             "esp32s31": "packages/dev.einknext.sketch/1.3.0/esp32s31.aot"

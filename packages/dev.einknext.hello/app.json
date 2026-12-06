@@ -4,5 +4,17 @@
   "summary": "第一个原生应用示例",
   "description": "演示 ABI 1.2：绘图、16 级灰度、触摸、按键、定时器、时间与电量、振动和前光、私有存储，以及联网和共享文件权限的申请。",
   "publisher": "eink-next",
-  "category": "工具"
+  "category": "工具",
+  "rating": {
+    "average": 4.3,
+    "count": 6,
+    "stars": [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    "test": true
+  }
 }
