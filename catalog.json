@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-10T12:31:58Z",
+  "generated": "2026-12-10T12:45:09Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -555,13 +555,54 @@
     },
     {
       "id": "dev.einknext.jokercards",
-      "name": "小丑卡牌",
-      "summary": "为电子墨水屏设计的扑克构筑与小丑卡牌游戏",
+      "name": "小丑牌·墨印",
+      "summary": "为电子墨水屏重制的扑克构筑与小丑牌游戏",
       "description": "从八张手牌中选择最多五张组成牌型，以筹码乘倍率击败小盲注、大盲注和Boss盲注；在商店购买具有不同联动效果的小丑牌，并逐步提升牌型等级。界面按684x1216电子墨水屏重新排版，花色、卡牌和小丑效果同时使用轮廓、字母、灰度与纹理标识，不依赖颜色。支持触摸、实体翻页键和自动存档。",
       "publisher": "eink-next",
       "category": "游戏",
       "channel": "community",
       "releases": [
+        {
+          "version": "1.0.1",
+          "target": "wasm32",
+          "abi": {
+            "major": 1,
+            "minor": 12
+          },
+          "boards": [
+            "*"
+          ],
+          "size": 40399,
+          "sha256": "50c797967b95681a6da83eee606db04ecf16c3e81a542cd34c08b05861c768e3",
+          "permissions": [
+            "keys",
+            "private_storage",
+            "vibration"
+          ],
+          "url": "packages/dev.einknext.jokercards/1.0.1/wasm32.wasm",
+          "manifest": "packages/dev.einknext.jokercards/1.0.1/shot2.bin",
+          "signature": "packages/dev.einknext.jokercards/1.0.1/wasm32.manifest.sig",
+          "entitlements": "packages/dev.einknext.jokercards/1.0.1/wasm32.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.jokercards/1.0.1/wasm32.entitlements.sig",
+          "published": "2026-12-10",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.jokercards/1.0.1/shot1.bin",
+              "sha256": "146387963a39b8c359e574bb72bafaf399aaf0f784112e623b64cc050fce51a7"
+            },
+            {
+              "image": "packages/dev.einknext.jokercards/1.0.1/shot2.bin",
+              "sha256": "c5a3884e60a9533e434bda246d0853fca42065b638ac375114b943d769e066bc"
+            }
+          ],
+          "notes": "名称改回「小丑牌·墨印」；本局结束画面不再与按钮文字重叠；长按 NEXT 键全屏刷新，清除残影；底部按键说明缩为一行。",
+          "aot": {
+            "esp32s31": "packages/dev.einknext.jokercards/1.0.1/esp32s31.aot"
+          },
+          "icon": {
+            "symbol": "casino"
+          }
+        },
         {
           "version": "1.0.0",
           "target": "wasm32",
