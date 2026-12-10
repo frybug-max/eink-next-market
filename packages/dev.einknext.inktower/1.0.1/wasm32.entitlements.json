@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"dev.einknext.inktower","version":"1.0.1","target":"wasm32","sha256":"05ebc7b9f67595ae5642fd2305a19f19b03d85bb168f00131517749c4de7a9e6","entitlements":[],"aot":{"esp32s31":"ef0012f11f379657d43ddb3e417a0d61abafd10b36b9b34818f5a2ced5a08218"}}

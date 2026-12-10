@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.inktower",
+  "name": "墨塔24层",
+  "version": "1.0.1",
+  "abi": {
+    "major": 1,
+    "minor": 12
+  },
+  "target": "wasm32",
+  "boards": [
+    "*"
+  ],
+  "entry": "app_main",
+  "size": 23489,
+  "sha256": "05ebc7b9f67595ae5642fd2305a19f19b03d85bb168f00131517749c4de7a9e6",
+  "permissions": [
+    "keys",
+    "private_storage"
+  ],
+  "keys": [
+    "home",
+    "next",
+    "previous"
+  ],
+  "category": "游戏",
+  "icon": {
+    "symbol": "shield"
+  }
+}
