@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-06T14:44:01Z",
+  "generated": "2026-12-10T03:23:32Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -466,10 +466,10 @@
       "id": "dev.einknext.music",
       "name": "音乐",
       "summary": "官方音乐播放器：专辑封面、歌词、歌单、定时关闭、断点续播",
-      "description": "播放存储卡 /Music 里的 MP3 和 WAV（可按 歌手/专辑 分文件夹）。媒体库分 歌曲、专辑（封面网格）、歌手、文件夹、歌单；读取 ID3 标签（含 GBK 编码的中文标签），没有标签时从文件名和文件夹推断。正在播放：大封面（内嵌封面或文件夹里的 cover.jpg/folder.jpg）、同步歌词（同名 .lrc，支持 GBK）、拖动进度、随机、列表循环/单曲循环、收藏、音量、定时关闭（15–90 分钟或播完这首）、播放队列（下一首播放、加入队列）。歌单：我的收藏、最近播放、最常播放和存储卡上的 .m3u。退出时记住队列和进度，下次接着播。翻页键在列表里翻页、在正在播放里切歌（列表里长按切歌），音量键调音量。原生应用。需要固件 ABI 1.7。",
+      "description": "播放存储卡 /Music 里的 MP3 和 WAV（可按 歌手/专辑 分文件夹）。媒体库分 歌曲、专辑（封面网格）、歌手、文件夹、歌单；读取 ID3 标签（含 GBK 编码的中文标签），没有标签时从文件名和文件夹推断。正在播放：大封面（内嵌封面或文件夹里的 cover.jpg/folder.jpg）、同步歌词（同名 .lrc，支持 GBK）、拖动进度、随机、列表循环/单曲循环、收藏、音量、定时关闭（15–90 分钟或播完这首）、播放队列（下一首播放、加入队列）。歌单：我的收藏、最近播放、最常播放和存储卡上的 .m3u。退出时记住队列和进度，下次接着播。首页小组件「上次播放」：封面、歌名、歌手和进度，点一下直接进入正在播放。翻页键在列表里翻页、在正在播放里切歌（列表里长按切歌），音量键调音量。原生应用。休眠时保持在原处，醒来暂停在刚才的位置。需要固件 ABI 1.11。",
       "publisher": "eink-next",
       "category": "生活",
-      "channel": "",
+      "channel": "official",
       "rating": {
         "average": 4.2,
         "count": 25,
@@ -483,6 +483,76 @@
         "test": true
       },
       "releases": [
+        {
+          "version": "2.3.0",
+          "target": "esp32s3",
+          "abi": {
+            "major": 1,
+            "minor": 11
+          },
+          "boards": [
+            "metalio-397"
+          ],
+          "size": 136120,
+          "sha256": "04d12434fa58a7775aa601e768eb0ba81d281f8563182cfa276c97f9f3dc1205",
+          "permissions": [
+            "audio",
+            "keys",
+            "private_storage",
+            "shared_files"
+          ],
+          "url": "packages/dev.einknext.music/2.3.0/esp32s3.elf",
+          "manifest": "packages/dev.einknext.music/2.3.0/shot1.bin",
+          "signature": "packages/dev.einknext.music/2.3.0/esp32s3.manifest.sig",
+          "entitlements": "packages/dev.einknext.music/2.3.0/esp32s3.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.music/2.3.0/esp32s3.entitlements.sig",
+          "published": "2026-12-10",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.music/2.3.0/shot1.bin",
+              "sha256": "43d31957afafb9d5bd9aa4dd1f387420415ea359a751eb0305a1fac16b46259b"
+            }
+          ],
+          "notes": "首页小组件「上次播放」：封面、歌名、歌手和进度，有「封面」「简洁」两种样式，点一下直接进入正在播放。退出和待机时记下当前歌曲。需要固件 ABI 1.11。",
+          "icon": {
+            "symbol": "music_note"
+          }
+        },
+        {
+          "version": "2.3.0",
+          "target": "esp32s31",
+          "abi": {
+            "major": 1,
+            "minor": 11
+          },
+          "boards": [
+            "metalio-470"
+          ],
+          "size": 136368,
+          "sha256": "776eb01c6b1d368673c51bda75fb57150f2aebf663d0445178d28c219b7a34e8",
+          "permissions": [
+            "audio",
+            "keys",
+            "private_storage",
+            "shared_files"
+          ],
+          "url": "packages/dev.einknext.music/2.3.0/esp32s31.elf",
+          "manifest": "packages/dev.einknext.music/2.3.0/shot1.bin",
+          "signature": "packages/dev.einknext.music/2.3.0/esp32s31.manifest.sig",
+          "entitlements": "packages/dev.einknext.music/2.3.0/esp32s31.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.music/2.3.0/esp32s31.entitlements.sig",
+          "published": "2026-12-10",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.music/2.3.0/shot1.bin",
+              "sha256": "43d31957afafb9d5bd9aa4dd1f387420415ea359a751eb0305a1fac16b46259b"
+            }
+          ],
+          "notes": "首页小组件「上次播放」：封面、歌名、歌手和进度，有「封面」「简洁」两种样式，点一下直接进入正在播放。退出和待机时记下当前歌曲。需要固件 ABI 1.11。",
+          "icon": {
+            "symbol": "music_note"
+          }
+        },
         {
           "version": "2.1.1",
           "target": "esp32s3",
@@ -613,10 +683,10 @@
       "id": "dev.einknext.nextboy",
       "name": "NextBoy",
       "summary": "GB / GBC 掌机模拟器：即时存档、仿掌机外观、墨水屏 60 帧",
-      "description": "在墨水屏上玩黑白和彩色 GB 游戏（彩色以 10 级灰度显示）。画面放大 3 倍，用跟手模式的视频窗口驱动屏幕，每秒 60 帧。把 .gb / .gbc 文件放进存储卡的 /Games/GB 文件夹（可建子文件夹）。仿经典掌机的界面：十字键、A/B、SELECT/START 可两指同时按；下一页键 = A，上一页键 = B，音量键调音量，HOME 或「菜单」暂停。暂停菜单：4 个即时存档位（带画面缩略图）、读档、设置、重新开始；退出时自动存档，下次直接接着玩。设置（按游戏记住）：60/30 帧、灰度风格、声音、A/B 连发、按键震动；按住「快进」3 倍速。卡带存档自动保存，MBC3 时钟用设备时间。核心和画面放在片上内存（76 KB）里运行，更快；运行时 Wi-Fi 关闭以腾出内存。需要固件 ABI 1.8。模拟内核：Walnut-CGB、MiniGB APU（MIT），思路来自 Wenting Zhang 的 PaperBoy。",
+      "description": "在墨水屏上玩黑白和彩色 GB 游戏（彩色以 10 级灰度显示）。画面放大 3 倍，用跟手模式的视频窗口驱动屏幕，每秒 60 帧。把 .gb / .gbc 文件放进存储卡的 /Games/GB 文件夹（可建子文件夹）。仿经典掌机的界面：十字键、A/B、SELECT/START 可两指同时按；下一页键 = A，上一页键 = B，音量键调音量，HOME 或「菜单」暂停。暂停菜单：4 个即时存档位（带画面缩略图）、读档、设置、重新开始；退出时自动存档，下次直接接着玩。首页小组件「继续游戏」：上次的游戏、时间和画面，点一下直接接着玩。设置（按游戏记住）：60/30 帧、灰度风格、声音、A/B 连发、按键震动；按住「快进」3 倍速。卡带存档自动保存，MBC3 时钟用设备时间。核心和画面放在片上内存（76 KB）里运行，更快；运行时 Wi-Fi 关闭以腾出内存。需要固件 ABI 1.11。模拟内核：Walnut-CGB、MiniGB APU（MIT），思路来自 Wenting Zhang 的 PaperBoy。",
       "publisher": "eink-next",
       "category": "游戏",
-      "channel": "",
+      "channel": "official",
       "rating": {
         "average": 4.5,
         "count": 32,
@@ -630,6 +700,48 @@
         "test": true
       },
       "releases": [
+        {
+          "version": "1.4.0",
+          "target": "esp32s31",
+          "abi": {
+            "major": 1,
+            "minor": 11
+          },
+          "boards": [
+            "metalio-470"
+          ],
+          "size": 68596,
+          "sha256": "96f9b3a95636f6abf6925fa3b44298ec590b069f1ca7b4e3406a229d5775903e",
+          "permissions": [
+            "audio",
+            "display_follow",
+            "keep_awake",
+            "keys",
+            "private_storage",
+            "shared_files",
+            "vibration"
+          ],
+          "url": "packages/dev.einknext.nextboy/1.4.0/esp32s31.elf",
+          "manifest": "packages/dev.einknext.nextboy/1.4.0/shot2.bin",
+          "signature": "packages/dev.einknext.nextboy/1.4.0/esp32s31.manifest.sig",
+          "entitlements": "packages/dev.einknext.nextboy/1.4.0/esp32s31.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.nextboy/1.4.0/esp32s31.entitlements.sig",
+          "published": "2026-12-10",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.nextboy/1.4.0/shot1.bin",
+              "sha256": "5f373fe0be0addae78652ba1c29d87ebb2c19814135fbacf0340ee39dfdbc480"
+            },
+            {
+              "image": "packages/dev.einknext.nextboy/1.4.0/shot2.bin",
+              "sha256": "6cf1dbeb3474a6915f998761181a8f3ae9014908ebf37fee24da3447975c0638"
+            }
+          ],
+          "notes": "首页小组件「继续游戏」：上次的游戏、时间和画面，有「卡片」「大图」两种样式，点一下直接接着玩。需要固件 ABI 1.11。",
+          "icon": {
+            "symbol": "sports_esports"
+          }
+        },
         {
           "version": "1.3.0",
           "target": "esp32s31",

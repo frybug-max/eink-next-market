@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.music",
+  "name": "音乐",
+  "version": "2.3.0",
+  "abi": {
+    "major": 1,
+    "minor": 11
+  },
+  "target": "esp32s3",
+  "boards": [
+    "metalio-397"
+  ],
+  "entry": "app_main",
+  "size": 136120,
+  "sha256": "04d12434fa58a7775aa601e768eb0ba81d281f8563182cfa276c97f9f3dc1205",
+  "permissions": [
+    "audio",
+    "keys",
+    "private_storage",
+    "shared_files"
+  ],
+  "keys": [
+    "next",
+    "previous",
+    "volume_down",
+    "volume_up"
+  ],
+  "category": "生活",
+  "icon": {
+    "symbol": "music_note"
+  },
+  "widgets": [
+    {
+      "id": "now",
+      "name": "上次播放",
+      "sizes": [
+        "2x1",
+        "4x1"
+      ],
+      "open": "now_playing",
+      "styles": [
+        {
+          "id": "cover",
+          "name": "封面",
+          "layout": {
+            "2x1": {
+              "kind": "media",
+              "image": "{cover}",
+              "title": "{title}",
+              "body": "{artist}",
+              "progress": "{progress}"
+            },
+            "4x1": {
+              "kind": "media",
+              "image": "{cover}",
+              "title": "{title}",
+              "body": "{artist}",
+              "note": "{elapsed} / {duration}",
+              "progress": "{progress}"
+            }
+          }
+        },
+        {
+          "id": "plain",
+          "name": "简洁",
+          "layout": {
+            "2x1": {
+              "kind": "text",
+              "title": "{title}",
+              "body": "{artist}",
+              "note": "{elapsed} / {duration}"
+            },
+            "4x1": {
+              "kind": "progress",
+              "title": "{title}",
+              "value": "{progress}",
+              "label": "{artist}",
+              "note": "{elapsed} / {duration}"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

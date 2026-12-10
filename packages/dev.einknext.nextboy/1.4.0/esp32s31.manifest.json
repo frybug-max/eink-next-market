@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.nextboy",
+  "name": "NextBoy",
+  "version": "1.4.0",
+  "abi": {
+    "major": 1,
+    "minor": 11
+  },
+  "target": "esp32s31",
+  "boards": [
+    "metalio-470"
+  ],
+  "entry": "app_main",
+  "size": 68596,
+  "sha256": "96f9b3a95636f6abf6925fa3b44298ec590b069f1ca7b4e3406a229d5775903e",
+  "permissions": [
+    "audio",
+    "display_follow",
+    "keep_awake",
+    "keys",
+    "private_storage",
+    "shared_files",
+    "vibration"
+  ],
+  "keys": [
+    "home",
+    "next",
+    "previous",
+    "volume_down",
+    "volume_up"
+  ],
+  "memory": {
+    "internalKb": 76
+  },
+  "category": "游戏",
+  "icon": {
+    "symbol": "sports_esports"
+  },
+  "widgets": [
+    {
+      "id": "resume",
+      "name": "继续游戏",
+      "sizes": [
+        "2x2",
+        "2x1"
+      ],
+      "open": "resume",
+      "styles": [
+        {
+          "id": "card",
+          "name": "卡片",
+          "layout": {
+            "2x2": {
+              "kind": "media",
+              "image": "{shot}",
+              "title": "{game}",
+              "note": "{note}"
+            },
+            "2x1": {
+              "kind": "media",
+              "image": "{shot}",
+              "title": "{game}",
+              "note": "{note}"
+            }
+          }
+        },
+        {
+          "id": "shot",
+          "name": "大图",
+          "layout": {
+            "2x2": {
+              "kind": "image",
+              "image": "{shot}",
+              "title": "{game}"
+            },
+            "2x1": {
+              "kind": "image",
+              "image": "{shot}",
+              "title": "{game}"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
