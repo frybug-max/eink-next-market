@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-10T03:23:32Z",
+  "generated": "2026-12-10T09:53:04Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -459,6 +459,57 @@
           "permissions": [],
           "url": "packages/dev.einknext.hello/1.1.0/esp32s31.elf",
           "manifest": "packages/dev.einknext.hello/1.1.0/esp32s31.manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "dev.einknext.inktower",
+      "name": "墨塔24层",
+      "summary": "为电子墨水屏设计的24层回合制魔塔",
+      "description": "一款独立设计的24层魔塔：探索13x13楼层，收集三种钥匙，选择性挑战怪物，用金币升级生命和攻防。战斗前显示预计伤害，楼层可往返，进度自动保存。所有原本依赖颜色的门、钥匙、道具和敌人都同时使用纹理、灰度和字母符号标识，适合16级灰度及黑白电子墨水屏。触摸方向键移动，点地图可检查对象。",
+      "publisher": "eink-next",
+      "category": "游戏",
+      "channel": "community",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "target": "wasm32",
+          "abi": {
+            "major": 1,
+            "minor": 11
+          },
+          "boards": [
+            "*"
+          ],
+          "size": 23439,
+          "sha256": "ad70d0ec6814cc185a3273899fe36125c771fd35203489517e55c7a1c1c46816",
+          "permissions": [
+            "keys",
+            "private_storage"
+          ],
+          "url": "packages/dev.einknext.inktower/1.0.0/wasm32.wasm",
+          "manifest": "packages/dev.einknext.inktower/1.0.0/shot2.bin",
+          "signature": "packages/dev.einknext.inktower/1.0.0/wasm32.manifest.sig",
+          "entitlements": "packages/dev.einknext.inktower/1.0.0/wasm32.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.inktower/1.0.0/wasm32.entitlements.sig",
+          "published": "2026-12-10",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.inktower/1.0.0/shot1.bin",
+              "sha256": "14f0179c4c2dd96314d26a07de8bf788ad8b028dc4cfb1ab6bccb73f2532f12a"
+            },
+            {
+              "image": "packages/dev.einknext.inktower/1.0.0/shot2.bin",
+              "sha256": "9de6f6c7fbbd5925e13f864575df85b7d9f1b57c37ebff112a8f17dbab6f57f7"
+            }
+          ],
+          "notes": "首个版本：24 层原创魔塔，13x13 楼层、三种钥匙、商店升级、怪物手册与预计伤害；门、钥匙、道具和怪物都用纹理加字母标识，适合墨水屏。",
+          "aot": {
+            "esp32s31": "packages/dev.einknext.inktower/1.0.0/esp32s31.aot"
+          },
+          "icon": {
+            "symbol": "shield"
+          }
         }
       ]
     },
