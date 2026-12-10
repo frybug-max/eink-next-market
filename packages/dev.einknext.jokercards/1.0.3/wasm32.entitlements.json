@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"dev.einknext.jokercards","version":"1.0.3","target":"wasm32","sha256":"7af0b4b5c0b580f49e84288d16174d540da6de69c67172e7d498a404e87874f7","entitlements":[],"aot":{"esp32s31":"b0320d2615ec47b047da5e8275294e890c785604e1d8f2c1dc1ca4d59ac7c3a3"}}
