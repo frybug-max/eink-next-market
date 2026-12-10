@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.jokercards",
+  "name": "小丑卡牌",
+  "version": "1.0.0",
+  "abi": {
+    "major": 1,
+    "minor": 12
+  },
+  "target": "wasm32",
+  "boards": [
+    "*"
+  ],
+  "entry": "app_main",
+  "size": 39734,
+  "sha256": "0731706ff9067b6e67e8cd4d1de22be474efb5837ba255b5ee9dbef20b11a1ec",
+  "permissions": [
+    "keys",
+    "private_storage",
+    "vibration"
+  ],
+  "keys": [
+    "home",
+    "next",
+    "previous"
+  ],
+  "category": "游戏",
+  "icon": {
+    "symbol": "casino"
+  }
+}
