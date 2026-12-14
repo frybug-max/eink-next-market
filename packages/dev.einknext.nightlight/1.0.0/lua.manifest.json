@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.nightlight",
+  "name": "小夜灯",
+  "version": "1.0.0",
+  "abi": {
+    "major": 1,
+    "minor": 13
+  },
+  "target": "lua",
+  "boards": [
+    "*"
+  ],
+  "entry": "app_main",
+  "size": 3025,
+  "sha256": "c3eb0a95a6f9a1481ea0ac3a781b1e69657a03368ff43661e8367e5cf8fc53d0",
+  "permissions": [
+    "private_storage",
+    "usb_power"
+  ],
+  "category": "生活",
+  "icon": {
+    "symbol": "lightbulb"
+  }
+}

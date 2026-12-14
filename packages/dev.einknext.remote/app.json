@@ -1,0 +1,9 @@
+{
+  "id": "dev.einknext.remote",
+  "name": "遥控器",
+  "summary": "用 USB 红外模块学习、发送遥控信号",
+  "description": "把 USB 红外模块（如 Tiqiaa Tview）插到 Type-C 口，就能把电视、空调、机顶盒的遥控器学到设备上，也能直接输入 NEC、三星、索尼、RC5 码值。示例：ABI 1.13 的外接设备与红外接口。",
+  "publisher": "eink-next",
+  "category": "工具",
+  "channel": "community"
+}

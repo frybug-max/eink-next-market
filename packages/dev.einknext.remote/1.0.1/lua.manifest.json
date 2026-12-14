@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.remote",
+  "name": "遥控器",
+  "version": "1.0.1",
+  "abi": {
+    "major": 1,
+    "minor": 13
+  },
+  "target": "lua",
+  "boards": [
+    "*"
+  ],
+  "entry": "app_main",
+  "size": 17729,
+  "sha256": "96c426bb762628726e3d631f63bfb1a56ada843aa4e3a1dbc550cc5e0ddc74ca",
+  "permissions": [
+    "private_storage",
+    "usb_device"
+  ],
+  "category": "工具",
+  "icon": {
+    "symbol": "devices"
+  }
+}

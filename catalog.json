@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-10T13:45:55Z",
+  "generated": "2026-12-14T13:05:51Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -1108,6 +1108,78 @@
           "notes": "首个版本：黑白 GB 模拟器，视频窗口 60 帧，双指按键，游戏声音，卡带存档",
           "icon": {
             "symbol": "sports_esports"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dev.einknext.nightlight",
+      "name": "小夜灯",
+      "summary": "给 Type-C 口上的 USB 小灯供电，可定时",
+      "description": "把 USB 小灯插到 Type-C 口（用 OTG 转接头）：开关、三档亮度，离开应用后还能再亮一段时间，待机时也亮，到时间自动关。示例：ABI 1.13 的 USB 供电。",
+      "publisher": "eink-next",
+      "category": "生活",
+      "channel": "community",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "target": "lua",
+          "abi": {
+            "major": 1,
+            "minor": 13
+          },
+          "boards": [
+            "*"
+          ],
+          "size": 3025,
+          "sha256": "c3eb0a95a6f9a1481ea0ac3a781b1e69657a03368ff43661e8367e5cf8fc53d0",
+          "permissions": [
+            "private_storage",
+            "usb_power"
+          ],
+          "url": "packages/dev.einknext.nightlight/1.0.0/lua.lua",
+          "manifest": "packages/dev.einknext.nightlight/1.0.0/lua.manifest.json",
+          "signature": "packages/dev.einknext.nightlight/1.0.0/lua.manifest.sig",
+          "published": "2026-12-14",
+          "notes": "首个版本：给 Type-C 口上的 USB 小灯供电，三档亮度，离开应用后可再亮 15 分钟到 8 小时。需要固件 ABI 1.13。",
+          "icon": {
+            "symbol": "lightbulb"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dev.einknext.remote",
+      "name": "遥控器",
+      "summary": "用 USB 红外模块学习、发送遥控信号",
+      "description": "把 USB 红外模块（如 Tiqiaa Tview）插到 Type-C 口，就能把电视、空调、机顶盒的遥控器学到设备上，也能直接输入 NEC、三星、索尼、RC5 码值。示例：ABI 1.13 的外接设备与红外接口。",
+      "publisher": "eink-next",
+      "category": "工具",
+      "channel": "community",
+      "releases": [
+        {
+          "version": "1.0.1",
+          "target": "lua",
+          "abi": {
+            "major": 1,
+            "minor": 13
+          },
+          "boards": [
+            "*"
+          ],
+          "size": 17729,
+          "sha256": "96c426bb762628726e3d631f63bfb1a56ada843aa4e3a1dbc550cc5e0ddc74ca",
+          "permissions": [
+            "private_storage",
+            "usb_device"
+          ],
+          "url": "packages/dev.einknext.remote/1.0.1/lua.lua",
+          "manifest": "packages/dev.einknext.remote/1.0.1/lua.manifest.json",
+          "signature": "packages/dev.einknext.remote/1.0.1/lua.manifest.sig",
+          "published": "2026-12-14",
+          "notes": "首个版本：学习电视、空调、机顶盒遥控器的按键，或直接输入 NEC、三星、索尼、RC5 码值。需要 USB 红外模块（如 Tiqiaa Tview）和固件 ABI 1.13。",
+          "icon": {
+            "symbol": "devices"
           }
         }
       ]
