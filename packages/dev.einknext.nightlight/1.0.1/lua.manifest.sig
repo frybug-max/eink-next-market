@@ -1,1 +1,0 @@
-{"algorithm":"ed25519","key":"5c60342111ed34d7","signature":"ecfa30e06268594bf9ab3d326900fe0fee0586e59b6ec321e112aca40054579a0efdbb048ca0adaba85ca9a40cf37a35e0a0ed4f1dad6ac18a6431ae028a7c02"}

@@ -1,9 +1,0 @@
-{
-  "id": "dev.einknext.nightlight",
-  "name": "小夜灯",
-  "summary": "给 Type-C 口上的 USB 小灯供电，可定时",
-  "description": "把 USB 小灯插到 Type-C 口（用 OTG 转接头）：开关、三档亮度，离开应用后还能再亮一段时间，待机时也亮，到时间自动关。示例：ABI 1.13 的 USB 供电。",
-  "publisher": "eink-next",
-  "category": "生活",
-  "channel": "community"
-}
