@@ -1,1 +1,1 @@
-{"algorithm":"ed25519","key":"43b92ad48e3cfbcf","signature":"9ae53da51dfb538d3f852d82fd3da6daa42923cdb4b6bc068a3a6679a01183294f74ac60b1f83e1999b42bf28ef670c05c0710533e413a90d28a21d69a6d9d09"}
+{"algorithm":"ed25519","key":"43b92ad48e3cfbcf","signature":"72b5fec03aa3d4112ff5d611162a0fed84fde90a82057fdb16ca49ba9432013a6eba8af3b6f665f6a34ff0f10c83ccd2bb235cf46c82ef9dac5a9c9da043f005"}

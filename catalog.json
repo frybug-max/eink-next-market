@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-14T13:05:51Z",
+  "generated": "2026-12-14T18:54:37Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -1121,6 +1121,31 @@
       "category": "生活",
       "channel": "community",
       "releases": [
+        {
+          "version": "1.0.1",
+          "target": "lua",
+          "abi": {
+            "major": 1,
+            "minor": 13
+          },
+          "boards": [
+            "*"
+          ],
+          "size": 3098,
+          "sha256": "238fe5e90eab56390a79bcc069c4cd905fe528b7888932588790f13af8c88dad",
+          "permissions": [
+            "private_storage",
+            "usb_power"
+          ],
+          "url": "packages/dev.einknext.nightlight/1.0.1/lua.lua",
+          "manifest": "packages/dev.einknext.nightlight/1.0.1/lua.manifest.json",
+          "signature": "packages/dev.einknext.nightlight/1.0.1/lua.manifest.sig",
+          "published": "2026-12-15",
+          "notes": "三档亮度改为 4.88 / 4.48 / 4.08V：固件把对外供电限制在 4.88V，误插充电器也不会倒灌（需要固件 acb57d4 或更新）。页面上提醒亮着时不要往接口插充电器。",
+          "icon": {
+            "symbol": "lightbulb"
+          }
+        },
         {
           "version": "1.0.0",
           "target": "lua",
