@@ -1,0 +1,13 @@
+{
+  "id": "pixelarticons",
+  "kind": "icons",
+  "name": "Pixelarticons",
+  "summary": "21 个界面图标",
+  "publisher": "eink-next",
+  "license": "MIT",
+  "version": "1.0.0",
+  "file": "pixelarticons.ttf",
+  "size": 4104,
+  "sha256": "d11299d4fa70c55fe466373f350e6075aeb718d52c66c7aa962aac532e5e2cb9",
+  "preview_sha256": "e3cbc00a5239d879f91338d23c5afd5c54ab1c12c923d37f2e257bf54a2bbf85"
+}

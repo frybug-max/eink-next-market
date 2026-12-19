@@ -1,0 +1,13 @@
+{
+  "id": "mao",
+  "kind": "banner",
+  "name": "猫与草",
+  "summary": "拾起上次的阅读",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "mao.png",
+  "size": 4872,
+  "sha256": "d3535c6fd8885b6f9afcaa81468075b84127e6eb08589540ed290bb309993227",
+  "preview_sha256": "823a3fc6a7c0e25d87a34407a6112000d1c62a02a7023f74f1fb238c9aa5718b"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "mingcute",
+  "kind": "icons",
+  "name": "MingCute",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "file": "mingcute.ttf",
+  "size": 6608,
+  "sha256": "a67e5b30fc56b2f6c31e8f10753172128add88b606d94826a55c150263b64946",
+  "preview_sha256": "523f63467c175ff9c67fd4c305cda23275f18d69a12c7d55f788b891de462a34"
+}

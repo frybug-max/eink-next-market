@@ -1,0 +1,13 @@
+{
+  "id": "bootstrap",
+  "kind": "icons",
+  "name": "Bootstrap Icons",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "MIT",
+  "version": "1.0.0",
+  "file": "bootstrap.ttf",
+  "size": 6584,
+  "sha256": "38ba343e927a69afb9755dcae1716ab962458e11a36b8c1c4a184d9e1307d2ed",
+  "preview_sha256": "defb76b4bed59fc591061a45817c8fc57bdd1f2fd83e224dada37cd6c8460ed7"
+}

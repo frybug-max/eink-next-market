@@ -1,0 +1,13 @@
+{
+  "id": "feather",
+  "kind": "icons",
+  "name": "Feather",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "MIT",
+  "version": "1.0.0",
+  "file": "feather.ttf",
+  "size": 13564,
+  "sha256": "6097341c639657a74c20e77ca896c1ae394c6ac746028c5c1ccfcf538c250a10",
+  "preview_sha256": "f25b6f970ded898d4ed96ed72e17f366354f045d0005c01d86a9ec660b7ddbe0"
+}

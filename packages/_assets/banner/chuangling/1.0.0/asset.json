@@ -1,0 +1,13 @@
+{
+  "id": "chuangling",
+  "kind": "banner",
+  "name": "窗棂",
+  "summary": "窗含西岭",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "chuangling.png",
+  "size": 6393,
+  "sha256": "0f651c86c727271639b8d116038c46e084b30e23e6cb903d2bef90e5f651159a",
+  "preview_sha256": "980414d8b5c172de9a92e5744b7cfe0f320c36e85d09a11a98440a2a454b66f0"
+}

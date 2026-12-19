@@ -1,0 +1,13 @@
+{
+  "id": "xianshan",
+  "kind": "banner",
+  "name": "远山线描",
+  "summary": "山高水长，慢慢读",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "xianshan.png",
+  "size": 4186,
+  "sha256": "68bbfa69c82b57dc4f2a7c22649a1a7f4d21bd454066fa3421d0c2b507a40559",
+  "preview_sha256": "634ff7f38c2e0b100aa9ee42c0e6fa04864c11ee9432bb518741d055d12b12e5"
+}

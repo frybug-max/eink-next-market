@@ -1,0 +1,13 @@
+{
+  "id": "kanagawa",
+  "kind": "banner",
+  "name": "神奈川冲浪里",
+  "summary": "浪里",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "kanagawa.png",
+  "size": 32890,
+  "sha256": "f6b8f3a00d53c227af2c9ec27fe799aef34c8fa081491f09d0204e2895b3305c",
+  "preview_sha256": "328ab2f95fd5ee43b868addb144f90012193f2bb50156c70a48f83c661f559a1"
+}

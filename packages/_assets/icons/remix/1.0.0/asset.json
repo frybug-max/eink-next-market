@@ -1,0 +1,13 @@
+{
+  "id": "remix",
+  "kind": "icons",
+  "name": "Remix Icon",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "file": "remix.ttf",
+  "size": 4748,
+  "sha256": "e16a006e050f11163db6e26ecb5629d577c7253b7185335e19aa3f4cf68456c5",
+  "preview_sha256": "b3ddac16c86b7f25a77ff497e984c194910cacbd20ba351d31340850a6ceda03"
+}

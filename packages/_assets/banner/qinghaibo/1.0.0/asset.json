@@ -1,0 +1,13 @@
+{
+  "id": "qinghaibo",
+  "kind": "banner",
+  "name": "青海波",
+  "summary": "观海听涛",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "qinghaibo.png",
+  "size": 3334,
+  "sha256": "ae7dd05c1bdc561637552ab604d11a76a4f3e901a2a97c50b122cb55782c54df",
+  "preview_sha256": "ec1fe3919fe957edb2066ccaae44fc4560589766ab94009be02227cbe575f396"
+}

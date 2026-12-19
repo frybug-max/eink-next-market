@@ -1,0 +1,13 @@
+{
+  "id": "solar",
+  "kind": "icons",
+  "name": "Solar Linear",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "file": "solar.ttf",
+  "size": 15696,
+  "sha256": "50eddddfd98892c4e032fae45b0d5cf253037cefcf6fba6a82570635edeb825f",
+  "preview_sha256": "9337e6529a0159e217130108bbcbbfbb3510949aab0f4fbe5ab8300d416635a0"
+}

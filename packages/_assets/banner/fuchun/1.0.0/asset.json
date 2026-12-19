@@ -1,0 +1,13 @@
+{
+  "id": "fuchun",
+  "kind": "banner",
+  "name": "富春山居",
+  "summary": "富春山居",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "fuchun.png",
+  "size": 80383,
+  "sha256": "b588749162e8dc3725d2afab04dc26d653b7d8eb87fa4e8eeca83eca3e98018a",
+  "preview_sha256": "9592e75ac9687742a86af0272aade47093781aab5efc03e5f98ff307cfd71c8d"
+}

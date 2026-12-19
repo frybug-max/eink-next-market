@@ -1,0 +1,13 @@
+{
+  "id": "iconoir",
+  "kind": "icons",
+  "name": "Iconoir",
+  "summary": "21 个界面图标",
+  "publisher": "eink-next",
+  "license": "MIT",
+  "version": "1.0.0",
+  "file": "iconoir.ttf",
+  "size": 14952,
+  "sha256": "5e5929347f6213e40b17a9b1b822e26554a79b305797e8932122a7a7e1d97917",
+  "preview_sha256": "e7f54c5ac99a200adab035a2955823f644c38adec224d567998c8f4d62efe0c7"
+}

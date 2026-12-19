@@ -1,0 +1,13 @@
+{
+  "id": "zhu",
+  "kind": "banner",
+  "name": "竹影",
+  "summary": "竹影扫阶",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "zhu.png",
+  "size": 1147,
+  "sha256": "7fa71ba8e88be83ddffbbfb904e749ee4cbcf20319fd48bc4ebff4435ea560e4",
+  "preview_sha256": "0cdf3ab1ac04e06ae2a2d3f0324f125b5d1fc11e7916903b24f49387ed26cd1c"
+}

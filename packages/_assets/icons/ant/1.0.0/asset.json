@@ -1,0 +1,13 @@
+{
+  "id": "ant",
+  "kind": "icons",
+  "name": "Ant Design（蚂蚁）",
+  "summary": "19 个界面图标",
+  "publisher": "eink-next",
+  "license": "MIT",
+  "version": "1.0.0",
+  "file": "ant.ttf",
+  "size": 21452,
+  "sha256": "bae6baf9445509f73c2a220c16932d93a986907799a4c2087dca8a199afc55fd",
+  "preview_sha256": "da16c102d7e536c9b59946aebf5aa3509ba54b0be76a2a4401a5bc0fd80cc0b4"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "tdesign",
+  "kind": "icons",
+  "name": "TDesign（腾讯）",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "MIT",
+  "version": "1.0.0",
+  "file": "tdesign.ttf",
+  "size": 11212,
+  "sha256": "d280cebf42a8ce5235e7da7746f34ab8766e0c43de18c4e5989f0e0e24aa77b8",
+  "preview_sha256": "a24e9e3d228602b84733e671e2c3bf52b5c4c992fac1c3c461ccf7c8635cdd15"
+}

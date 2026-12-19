@@ -1,0 +1,13 @@
+{
+  "id": "xingye",
+  "kind": "banner",
+  "name": "星野",
+  "summary": "夜深",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "xingye.png",
+  "size": 4148,
+  "sha256": "ead28c0183570b329ee2f607479d81b2fde641a583729edb3870fc65eb02799b",
+  "preview_sha256": "e6c2a1a43c72322c03d2fc2f5f711dce9d004df619f19666972afb4917b7ff85"
+}

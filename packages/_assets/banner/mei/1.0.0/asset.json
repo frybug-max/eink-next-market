@@ -1,0 +1,13 @@
+{
+  "id": "mei",
+  "kind": "banner",
+  "name": "梅枝横斜",
+  "summary": "疏影横斜",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "mei.png",
+  "size": 7250,
+  "sha256": "041bf32e4481cd8344b922462b845fc147b898435f8cf2a085e1be1c3805bb69",
+  "preview_sha256": "cc5463ca8afd7ce647663f1304e7901d0ffd68930429e782834ea2a2a6b514d1"
+}

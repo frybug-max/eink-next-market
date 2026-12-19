@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-14T19:22:55Z",
+  "generated": "2026-12-19T04:36:49Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -1306,6 +1306,648 @@
           "notes": "第一版：用手指画画，演示跟手模式（约 60 帧/秒）。"
         }
       ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "ant",
+      "kind": "icons",
+      "name": "Ant Design（蚂蚁）",
+      "summary": "19 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 21452,
+      "sha256": "bae6baf9445509f73c2a220c16932d93a986907799a4c2087dca8a199afc55fd",
+      "url": "packages/_assets/icons/ant/1.0.0/ant.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/ant/1.0.0/preview.bin",
+        "sha256": "da16c102d7e536c9b59946aebf5aa3509ba54b0be76a2a4401a5bc0fd80cc0b4"
+      }
+    },
+    {
+      "id": "bootstrap",
+      "kind": "icons",
+      "name": "Bootstrap Icons",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 6584,
+      "sha256": "38ba343e927a69afb9755dcae1716ab962458e11a36b8c1c4a184d9e1307d2ed",
+      "url": "packages/_assets/icons/bootstrap/1.0.0/bootstrap.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/bootstrap/1.0.0/preview.bin",
+        "sha256": "defb76b4bed59fc591061a45817c8fc57bdd1f2fd83e224dada37cd6c8460ed7"
+      }
+    },
+    {
+      "id": "bootstrap-fill",
+      "kind": "icons",
+      "name": "Bootstrap Icons Fill",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 5528,
+      "sha256": "359483f8b86709dfc092f0d8decaa16bd4309f14cefc5c2cb1ff5731ff1e8d81",
+      "url": "packages/_assets/icons/bootstrap-fill/1.0.0/bootstrap-fill.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/bootstrap-fill/1.0.0/preview.bin",
+        "sha256": "63f9d356201614e5a3d2582fddb7a6b4f1200e6702357c9aa9745dda19d7cc4f"
+      }
+    },
+    {
+      "id": "carbon",
+      "kind": "icons",
+      "name": "Carbon (IBM)",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "Apache-2.0",
+      "version": "1.0.0",
+      "size": 5688,
+      "sha256": "4a0a1baf41369db68e298e7aa35b51d7f0597cbe3c319fe3f84d6be1bb66eaf3",
+      "url": "packages/_assets/icons/carbon/1.0.0/carbon.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/carbon/1.0.0/preview.bin",
+        "sha256": "85f58c9cc016be5cc9e27a1ecfc1fe26798954069fdc19d0f85cd5d83dd5962d"
+      }
+    },
+    {
+      "id": "feather",
+      "kind": "icons",
+      "name": "Feather",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 13564,
+      "sha256": "6097341c639657a74c20e77ca896c1ae394c6ac746028c5c1ccfcf538c250a10",
+      "url": "packages/_assets/icons/feather/1.0.0/feather.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/feather/1.0.0/preview.bin",
+        "sha256": "f25b6f970ded898d4ed96ed72e17f366354f045d0005c01d86a9ec660b7ddbe0"
+      }
+    },
+    {
+      "id": "heroicons",
+      "kind": "icons",
+      "name": "Heroicons",
+      "summary": "20 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 17384,
+      "sha256": "fbd52a084f5cf4c2ea75d76fb013a12fb7f14abc4d10d41ce4f4b585d0b5a8d2",
+      "url": "packages/_assets/icons/heroicons/1.0.0/heroicons.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/heroicons/1.0.0/preview.bin",
+        "sha256": "904c2e17dd4816cd0ab45f975e52d587457017c005a73c1fb90de00c629fb8b4"
+      }
+    },
+    {
+      "id": "hugeicons",
+      "kind": "icons",
+      "name": "Hugeicons",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 16300,
+      "sha256": "618c2c53e74d64979f2326a55a6aacf831cefa1e797d1e4f4c4f88315c8f8eaa",
+      "url": "packages/_assets/icons/hugeicons/1.0.0/hugeicons.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/hugeicons/1.0.0/preview.bin",
+        "sha256": "1c87e859acbe4071e133d5c4f688ea8e519a60f5a9b93b07f120d8d534119949"
+      }
+    },
+    {
+      "id": "iconoir",
+      "kind": "icons",
+      "name": "Iconoir",
+      "summary": "21 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 14952,
+      "sha256": "5e5929347f6213e40b17a9b1b822e26554a79b305797e8932122a7a7e1d97917",
+      "url": "packages/_assets/icons/iconoir/1.0.0/iconoir.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/iconoir/1.0.0/preview.bin",
+        "sha256": "e7f54c5ac99a200adab035a2955823f644c38adec224d567998c8f4d62efe0c7"
+      }
+    },
+    {
+      "id": "iconpark",
+      "kind": "icons",
+      "name": "IconPark（字节跳动）",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "Apache-2.0",
+      "version": "1.0.0",
+      "size": 16688,
+      "sha256": "86f1c99186ba77965cda9a1a03d47f3d4ae4c1bcf4d7b27c924e55efd720b408",
+      "url": "packages/_assets/icons/iconpark/1.0.0/iconpark.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/iconpark/1.0.0/preview.bin",
+        "sha256": "76bf4e74bfd6cd5239e5e9ade6a3c84a524545e7d6ec0d009a00b3e96f957897"
+      }
+    },
+    {
+      "id": "ionicons",
+      "kind": "icons",
+      "name": "Ionicons",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 24996,
+      "sha256": "4b8ccf57309437972c7a814ab9bb7f13e876c9e5ee86bda5c09dd90cfa173815",
+      "url": "packages/_assets/icons/ionicons/1.0.0/ionicons.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/ionicons/1.0.0/preview.bin",
+        "sha256": "8b349bafec1a77825ded810121847d6ecb0357a25fbfd43c3c8ae85ce820f1fc"
+      }
+    },
+    {
+      "id": "material-filled",
+      "kind": "icons",
+      "name": "Material Symbols Rounded（实心）",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "Apache-2.0",
+      "version": "1.0.0",
+      "size": 8312,
+      "sha256": "10947d1913163f2b179fe7bb569d221e5dc0cfdebcfd6ca772f75c1eb68bda8a",
+      "url": "packages/_assets/icons/material-filled/1.0.0/material-filled.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/material-filled/1.0.0/preview.bin",
+        "sha256": "3c9ae9b14c16ab5882874008d869ee641d0913166d14e5fb07e6b0b68d14b065"
+      }
+    },
+    {
+      "id": "material-outlined",
+      "kind": "icons",
+      "name": "Material Symbols Outlined",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "Apache-2.0",
+      "version": "1.0.0",
+      "size": 7084,
+      "sha256": "4203b0f1025c9e8e01ccc9574293ab58c94341ae2f815d62e29997bf7e5ec834",
+      "url": "packages/_assets/icons/material-outlined/1.0.0/material-outlined.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/material-outlined/1.0.0/preview.bin",
+        "sha256": "139d6ab9e4be72cf588083b88e468773a7ec0f31935034eae15ba533072a9de0"
+      }
+    },
+    {
+      "id": "material-sharp",
+      "kind": "icons",
+      "name": "Material Symbols Sharp",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "Apache-2.0",
+      "version": "1.0.0",
+      "size": 6584,
+      "sha256": "c30f3b7b36e7746640d7e47812b5479de5f5d81ba03af97d46dde91a94f0a632",
+      "url": "packages/_assets/icons/material-sharp/1.0.0/material-sharp.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/material-sharp/1.0.0/preview.bin",
+        "sha256": "634dcb452220e381d899ade42ade7e2a75c815f9a7c918910d3fad48451f3f20"
+      }
+    },
+    {
+      "id": "mingcute",
+      "kind": "icons",
+      "name": "MingCute",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "Apache-2.0",
+      "version": "1.0.0",
+      "size": 6608,
+      "sha256": "a67e5b30fc56b2f6c31e8f10753172128add88b606d94826a55c150263b64946",
+      "url": "packages/_assets/icons/mingcute/1.0.0/mingcute.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/mingcute/1.0.0/preview.bin",
+        "sha256": "523f63467c175ff9c67fd4c305cda23275f18d69a12c7d55f788b891de462a34"
+      }
+    },
+    {
+      "id": "phosphor",
+      "kind": "icons",
+      "name": "Phosphor Regular",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 13404,
+      "sha256": "e75b80988c5cd2b794afa7301d0f143eaf7f95c5866dc7605dab1c9db16e0077",
+      "url": "packages/_assets/icons/phosphor/1.0.0/phosphor.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/phosphor/1.0.0/preview.bin",
+        "sha256": "e29db71dc23c047a4192ba1641e6f4320e66a4b797d98510c01a8ee0674ceb36"
+      }
+    },
+    {
+      "id": "phosphor-bold",
+      "kind": "icons",
+      "name": "Phosphor Bold",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 13912,
+      "sha256": "0a1f76be88ee308044b416bd22b333d083b16d5f7a4889b80e7bfd03d6e177d5",
+      "url": "packages/_assets/icons/phosphor-bold/1.0.0/phosphor-bold.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/phosphor-bold/1.0.0/preview.bin",
+        "sha256": "014130112a9503acd613155dc607e30300e3417e3ba805625f77e52ff463518d"
+      }
+    },
+    {
+      "id": "phosphor-duotone",
+      "kind": "icons",
+      "name": "Phosphor Duotone",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 12964,
+      "sha256": "e8098cb3e00e2346cbc645b1409a0674c86aa492b7c631e9a3bacfd6da31bea7",
+      "url": "packages/_assets/icons/phosphor-duotone/1.0.0/phosphor-duotone.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/phosphor-duotone/1.0.0/preview.bin",
+        "sha256": "4baf9de8edddd0276eb1aafed54ec3100e1e2a0a11f23f5954446423c9a254c5"
+      }
+    },
+    {
+      "id": "phosphor-fill",
+      "kind": "icons",
+      "name": "Phosphor Fill",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 10640,
+      "sha256": "3e3f18cf0e3a9e727f58ef4dcbc0b40eb3d2cc482cbdb7f12cf9e54f10a518e2",
+      "url": "packages/_assets/icons/phosphor-fill/1.0.0/phosphor-fill.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/phosphor-fill/1.0.0/preview.bin",
+        "sha256": "1391db0dcd984e5c19b9bba1cf1575f3a2d15277dfed91e25769fb8836fcdb29"
+      }
+    },
+    {
+      "id": "phosphor-light",
+      "kind": "icons",
+      "name": "Phosphor Light",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 13192,
+      "sha256": "2ffe1e46283545bd7a262e3c9ceeab6642f54d992152b35f49e27d80d9d00748",
+      "url": "packages/_assets/icons/phosphor-light/1.0.0/phosphor-light.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/phosphor-light/1.0.0/preview.bin",
+        "sha256": "0cec4dcfe875d1b2762c604a33b20df5f15e69a0432a9d293e6c400343f4832a"
+      }
+    },
+    {
+      "id": "pixelarticons",
+      "kind": "icons",
+      "name": "Pixelarticons",
+      "summary": "21 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 4104,
+      "sha256": "d11299d4fa70c55fe466373f350e6075aeb718d52c66c7aa962aac532e5e2cb9",
+      "url": "packages/_assets/icons/pixelarticons/1.0.0/pixelarticons.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/pixelarticons/1.0.0/preview.bin",
+        "sha256": "e3cbc00a5239d879f91338d23c5afd5c54ab1c12c923d37f2e257bf54a2bbf85"
+      }
+    },
+    {
+      "id": "remix",
+      "kind": "icons",
+      "name": "Remix Icon",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "Apache-2.0",
+      "version": "1.0.0",
+      "size": 4748,
+      "sha256": "e16a006e050f11163db6e26ecb5629d577c7253b7185335e19aa3f4cf68456c5",
+      "url": "packages/_assets/icons/remix/1.0.0/remix.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/remix/1.0.0/preview.bin",
+        "sha256": "b3ddac16c86b7f25a77ff497e984c194910cacbd20ba351d31340850a6ceda03"
+      }
+    },
+    {
+      "id": "solar",
+      "kind": "icons",
+      "name": "Solar Linear",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "CC-BY-4.0",
+      "version": "1.0.0",
+      "size": 15696,
+      "sha256": "50eddddfd98892c4e032fae45b0d5cf253037cefcf6fba6a82570635edeb825f",
+      "url": "packages/_assets/icons/solar/1.0.0/solar.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/solar/1.0.0/preview.bin",
+        "sha256": "9337e6529a0159e217130108bbcbbfbb3510949aab0f4fbe5ab8300d416635a0"
+      }
+    },
+    {
+      "id": "tabler",
+      "kind": "icons",
+      "name": "Tabler",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 13244,
+      "sha256": "d88daa5f80100dbcafd493cdde89849ae378b53fe599b35ceb2912d23a9e1045",
+      "url": "packages/_assets/icons/tabler/1.0.0/tabler.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/tabler/1.0.0/preview.bin",
+        "sha256": "833ecf2ec5a108816ac487682d853c4a85dfe67d1e807bf1fa4f10303186ec2a"
+      }
+    },
+    {
+      "id": "tdesign",
+      "kind": "icons",
+      "name": "TDesign（腾讯）",
+      "summary": "22 个界面图标",
+      "publisher": "eink-next",
+      "license": "MIT",
+      "version": "1.0.0",
+      "size": 11212,
+      "sha256": "d280cebf42a8ce5235e7da7746f34ab8766e0c43de18c4e5989f0e0e24aa77b8",
+      "url": "packages/_assets/icons/tdesign/1.0.0/tdesign.ttf",
+      "preview": {
+        "image": "packages/_assets/icons/tdesign/1.0.0/preview.bin",
+        "sha256": "a24e9e3d228602b84733e671e2c3bf52b5c4c992fac1c3c461ccf7c8635cdd15"
+      }
+    },
+    {
+      "id": "chuangling",
+      "kind": "banner",
+      "name": "窗棂",
+      "summary": "窗含西岭",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 6393,
+      "sha256": "0f651c86c727271639b8d116038c46e084b30e23e6cb903d2bef90e5f651159a",
+      "url": "packages/_assets/banner/chuangling/1.0.0/chuangling.png",
+      "preview": {
+        "image": "packages/_assets/banner/chuangling/1.0.0/preview.bin",
+        "sha256": "980414d8b5c172de9a92e5744b7cfe0f320c36e85d09a11a98440a2a454b66f0"
+      }
+    },
+    {
+      "id": "fuchun",
+      "kind": "banner",
+      "name": "富春山居",
+      "summary": "富春山居",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 80383,
+      "sha256": "b588749162e8dc3725d2afab04dc26d653b7d8eb87fa4e8eeca83eca3e98018a",
+      "url": "packages/_assets/banner/fuchun/1.0.0/fuchun.png",
+      "preview": {
+        "image": "packages/_assets/banner/fuchun/1.0.0/preview.bin",
+        "sha256": "9592e75ac9687742a86af0272aade47093781aab5efc03e5f98ff307cfd71c8d"
+      }
+    },
+    {
+      "id": "jiangfan",
+      "kind": "banner",
+      "name": "江帆",
+      "summary": "一帆风顺",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 3958,
+      "sha256": "c87867fac6acd0e720baceba4a46c3482a70ba7a6ea9f0683f907eefa17aa07f",
+      "url": "packages/_assets/banner/jiangfan/1.0.0/jiangfan.png",
+      "preview": {
+        "image": "packages/_assets/banner/jiangfan/1.0.0/preview.bin",
+        "sha256": "ffab97a0569ce2da6232cf3590a108348d8147ca028e4c3a9b95326a282596f3"
+      }
+    },
+    {
+      "id": "kanagawa",
+      "kind": "banner",
+      "name": "神奈川冲浪里",
+      "summary": "浪里",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 32890,
+      "sha256": "f6b8f3a00d53c227af2c9ec27fe799aef34c8fa081491f09d0204e2895b3305c",
+      "url": "packages/_assets/banner/kanagawa/1.0.0/kanagawa.png",
+      "preview": {
+        "image": "packages/_assets/banner/kanagawa/1.0.0/preview.bin",
+        "sha256": "328ab2f95fd5ee43b868addb144f90012193f2bb50156c70a48f83c661f559a1"
+      }
+    },
+    {
+      "id": "mao",
+      "kind": "banner",
+      "name": "猫与草",
+      "summary": "拾起上次的阅读",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 4872,
+      "sha256": "d3535c6fd8885b6f9afcaa81468075b84127e6eb08589540ed290bb309993227",
+      "url": "packages/_assets/banner/mao/1.0.0/mao.png",
+      "preview": {
+        "image": "packages/_assets/banner/mao/1.0.0/preview.bin",
+        "sha256": "823a3fc6a7c0e25d87a34407a6112000d1c62a02a7023f74f1fb238c9aa5718b"
+      }
+    },
+    {
+      "id": "mei",
+      "kind": "banner",
+      "name": "梅枝横斜",
+      "summary": "疏影横斜",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 7250,
+      "sha256": "041bf32e4481cd8344b922462b845fc147b898435f8cf2a085e1be1c3805bb69",
+      "url": "packages/_assets/banner/mei/1.0.0/mei.png",
+      "preview": {
+        "image": "packages/_assets/banner/mei/1.0.0/preview.bin",
+        "sha256": "cc5463ca8afd7ce647663f1304e7901d0ffd68930429e782834ea2a2a6b514d1"
+      }
+    },
+    {
+      "id": "qianli",
+      "kind": "banner",
+      "name": "千里江山",
+      "summary": "千里江山",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 64146,
+      "sha256": "b9ae4d96bc06c76fd107ddfcf7d1a77f6553f49910a68472732e4827323fafab",
+      "url": "packages/_assets/banner/qianli/1.0.0/qianli.png",
+      "preview": {
+        "image": "packages/_assets/banner/qianli/1.0.0/preview.bin",
+        "sha256": "f03504eba584a48f1163532eb33c601d5191a82d9ab29af89ee20ba8655ab00b"
+      }
+    },
+    {
+      "id": "qinghaibo",
+      "kind": "banner",
+      "name": "青海波",
+      "summary": "观海听涛",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 3334,
+      "sha256": "ae7dd05c1bdc561637552ab604d11a76a4f3e901a2a97c50b122cb55782c54df",
+      "url": "packages/_assets/banner/qinghaibo/1.0.0/qinghaibo.png",
+      "preview": {
+        "image": "packages/_assets/banner/qinghaibo/1.0.0/preview.bin",
+        "sha256": "ec1fe3919fe957edb2066ccaae44fc4560589766ab94009be02227cbe575f396"
+      }
+    },
+    {
+      "id": "shudeng",
+      "kind": "banner",
+      "name": "书与灯",
+      "summary": "一盏灯，一本书",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 3083,
+      "sha256": "b6ab7a8798bfa1ca1a48053d5341638a00aa9997cc8fc101e10f62e296860ed7",
+      "url": "packages/_assets/banner/shudeng/1.0.0/shudeng.png",
+      "preview": {
+        "image": "packages/_assets/banner/shudeng/1.0.0/preview.bin",
+        "sha256": "a2d080572676689e1ef4d30f4b072e2e8c2920b6238817c239c4a43465d07cbd"
+      }
+    },
+    {
+      "id": "shuzhai",
+      "kind": "banner",
+      "name": "书斋",
+      "summary": "一灯一书",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 2763,
+      "sha256": "03365eb674818cc0d14c5e45c1b6c8960ca40119876ecd67fb21f19e865b2f1c",
+      "url": "packages/_assets/banner/shuzhai/1.0.0/shuzhai.png",
+      "preview": {
+        "image": "packages/_assets/banner/shuzhai/1.0.0/preview.bin",
+        "sha256": "4bb0d38fc38002e55b85448026fad06f0e93b1ab27d4e38aee20238fd57761bd"
+      }
+    },
+    {
+      "id": "song",
+      "kind": "banner",
+      "name": "松风",
+      "summary": "松风",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 7862,
+      "sha256": "c3b6ca7bf4dd0bde1c7f278ac5c3271c48b51e411ae02c875e3a4a3e19b266ea",
+      "url": "packages/_assets/banner/song/1.0.0/song.png",
+      "preview": {
+        "image": "packages/_assets/banner/song/1.0.0/preview.bin",
+        "sha256": "1c319338253eec0663cc5c2ae8d401593d10a3202b71e20a06a07120183b3004"
+      }
+    },
+    {
+      "id": "xianshan",
+      "kind": "banner",
+      "name": "远山线描",
+      "summary": "山高水长，慢慢读",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 4186,
+      "sha256": "68bbfa69c82b57dc4f2a7c22649a1a7f4d21bd454066fa3421d0c2b507a40559",
+      "url": "packages/_assets/banner/xianshan/1.0.0/xianshan.png",
+      "preview": {
+        "image": "packages/_assets/banner/xianshan/1.0.0/preview.bin",
+        "sha256": "634ff7f38c2e0b100aa9ee42c0e6fa04864c11ee9432bb518741d055d12b12e5"
+      }
+    },
+    {
+      "id": "xingye",
+      "kind": "banner",
+      "name": "星野",
+      "summary": "夜深",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 4148,
+      "sha256": "ead28c0183570b329ee2f607479d81b2fde641a583729edb3870fc65eb02799b",
+      "url": "packages/_assets/banner/xingye/1.0.0/xingye.png",
+      "preview": {
+        "image": "packages/_assets/banner/xingye/1.0.0/preview.bin",
+        "sha256": "e6c2a1a43c72322c03d2fc2f5f711dce9d004df619f19666972afb4917b7ff85"
+      }
+    },
+    {
+      "id": "xishan",
+      "kind": "banner",
+      "name": "溪山行旅",
+      "summary": "溪山行旅",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 80010,
+      "sha256": "be6b1c9b7c12454aa8412fdc1a001eac49f5946801727106f24690a7b9cf262c",
+      "url": "packages/_assets/banner/xishan/1.0.0/xishan.png",
+      "preview": {
+        "image": "packages/_assets/banner/xishan/1.0.0/preview.bin",
+        "sha256": "7a62d60c8319f7883d1adc7e0ce2a605ed11353099e285c9e642e91cbb4b7804"
+      }
+    },
+    {
+      "id": "yun",
+      "kind": "banner",
+      "name": "祥云明月",
+      "summary": "月白风清",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 5804,
+      "sha256": "586d5e18efaaf0a5464d46ebd0ea7f414e14dcb097a5998fb42f31beef2170e7",
+      "url": "packages/_assets/banner/yun/1.0.0/yun.png",
+      "preview": {
+        "image": "packages/_assets/banner/yun/1.0.0/preview.bin",
+        "sha256": "8ecbb47f3bb50bf079bd4bea4bd9340c50ddd134ab58662ea8fec23d7b52b21f"
+      }
+    },
+    {
+      "id": "zhu",
+      "kind": "banner",
+      "name": "竹影",
+      "summary": "竹影扫阶",
+      "publisher": "eink-next",
+      "license": "",
+      "version": "1.0.0",
+      "size": 1147,
+      "sha256": "7fa71ba8e88be83ddffbbfb904e749ee4cbcf20319fd48bc4ebff4435ea560e4",
+      "url": "packages/_assets/banner/zhu/1.0.0/zhu.png",
+      "preview": {
+        "image": "packages/_assets/banner/zhu/1.0.0/preview.bin",
+        "sha256": "0cdf3ab1ac04e06ae2a2d3f0324f125b5d1fc11e7916903b24f49387ed26cd1c"
+      }
     }
   ]
 }

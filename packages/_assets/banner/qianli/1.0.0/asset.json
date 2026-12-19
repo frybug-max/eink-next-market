@@ -1,0 +1,13 @@
+{
+  "id": "qianli",
+  "kind": "banner",
+  "name": "千里江山",
+  "summary": "千里江山",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "qianli.png",
+  "size": 64146,
+  "sha256": "b9ae4d96bc06c76fd107ddfcf7d1a77f6553f49910a68472732e4827323fafab",
+  "preview_sha256": "f03504eba584a48f1163532eb33c601d5191a82d9ab29af89ee20ba8655ab00b"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "xishan",
+  "kind": "banner",
+  "name": "溪山行旅",
+  "summary": "溪山行旅",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "xishan.png",
+  "size": 80010,
+  "sha256": "be6b1c9b7c12454aa8412fdc1a001eac49f5946801727106f24690a7b9cf262c",
+  "preview_sha256": "7a62d60c8319f7883d1adc7e0ce2a605ed11353099e285c9e642e91cbb4b7804"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "shuzhai",
+  "kind": "banner",
+  "name": "书斋",
+  "summary": "一灯一书",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "shuzhai.png",
+  "size": 2763,
+  "sha256": "03365eb674818cc0d14c5e45c1b6c8960ca40119876ecd67fb21f19e865b2f1c",
+  "preview_sha256": "4bb0d38fc38002e55b85448026fad06f0e93b1ab27d4e38aee20238fd57761bd"
+}

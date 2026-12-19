@@ -1,0 +1,13 @@
+{
+  "id": "phosphor-duotone",
+  "kind": "icons",
+  "name": "Phosphor Duotone",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "MIT",
+  "version": "1.0.0",
+  "file": "phosphor-duotone.ttf",
+  "size": 12964,
+  "sha256": "e8098cb3e00e2346cbc645b1409a0674c86aa492b7c631e9a3bacfd6da31bea7",
+  "preview_sha256": "4baf9de8edddd0276eb1aafed54ec3100e1e2a0a11f23f5954446423c9a254c5"
+}

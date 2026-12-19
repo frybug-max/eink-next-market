@@ -1,0 +1,13 @@
+{
+  "id": "phosphor-fill",
+  "kind": "icons",
+  "name": "Phosphor Fill",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "MIT",
+  "version": "1.0.0",
+  "file": "phosphor-fill.ttf",
+  "size": 10640,
+  "sha256": "3e3f18cf0e3a9e727f58ef4dcbc0b40eb3d2cc482cbdb7f12cf9e54f10a518e2",
+  "preview_sha256": "1391db0dcd984e5c19b9bba1cf1575f3a2d15277dfed91e25769fb8836fcdb29"
+}

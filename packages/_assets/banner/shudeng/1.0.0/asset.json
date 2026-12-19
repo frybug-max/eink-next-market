@@ -1,0 +1,13 @@
+{
+  "id": "shudeng",
+  "kind": "banner",
+  "name": "书与灯",
+  "summary": "一盏灯，一本书",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "shudeng.png",
+  "size": 3083,
+  "sha256": "b6ab7a8798bfa1ca1a48053d5341638a00aa9997cc8fc101e10f62e296860ed7",
+  "preview_sha256": "a2d080572676689e1ef4d30f4b072e2e8c2920b6238817c239c4a43465d07cbd"
+}

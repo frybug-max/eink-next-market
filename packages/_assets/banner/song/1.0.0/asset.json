@@ -1,0 +1,13 @@
+{
+  "id": "song",
+  "kind": "banner",
+  "name": "松风",
+  "summary": "松风",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "song.png",
+  "size": 7862,
+  "sha256": "c3b6ca7bf4dd0bde1c7f278ac5c3271c48b51e411ae02c875e3a4a3e19b266ea",
+  "preview_sha256": "1c319338253eec0663cc5c2ae8d401593d10a3202b71e20a06a07120183b3004"
+}

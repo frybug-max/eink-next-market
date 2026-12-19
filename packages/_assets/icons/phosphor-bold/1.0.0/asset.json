@@ -1,0 +1,13 @@
+{
+  "id": "phosphor-bold",
+  "kind": "icons",
+  "name": "Phosphor Bold",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "MIT",
+  "version": "1.0.0",
+  "file": "phosphor-bold.ttf",
+  "size": 13912,
+  "sha256": "0a1f76be88ee308044b416bd22b333d083b16d5f7a4889b80e7bfd03d6e177d5",
+  "preview_sha256": "014130112a9503acd613155dc607e30300e3417e3ba805625f77e52ff463518d"
+}

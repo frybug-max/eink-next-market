@@ -1,0 +1,13 @@
+{
+  "id": "phosphor-light",
+  "kind": "icons",
+  "name": "Phosphor Light",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "MIT",
+  "version": "1.0.0",
+  "file": "phosphor-light.ttf",
+  "size": 13192,
+  "sha256": "2ffe1e46283545bd7a262e3c9ceeab6642f54d992152b35f49e27d80d9d00748",
+  "preview_sha256": "0cec4dcfe875d1b2762c604a33b20df5f15e69a0432a9d293e6c400343f4832a"
+}

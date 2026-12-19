@@ -1,0 +1,13 @@
+{
+  "id": "iconpark",
+  "kind": "icons",
+  "name": "IconPark（字节跳动）",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "file": "iconpark.ttf",
+  "size": 16688,
+  "sha256": "86f1c99186ba77965cda9a1a03d47f3d4ae4c1bcf4d7b27c924e55efd720b408",
+  "preview_sha256": "76bf4e74bfd6cd5239e5e9ade6a3c84a524545e7d6ec0d009a00b3e96f957897"
+}

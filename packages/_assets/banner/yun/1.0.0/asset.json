@@ -1,0 +1,13 @@
+{
+  "id": "yun",
+  "kind": "banner",
+  "name": "祥云明月",
+  "summary": "月白风清",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "yun.png",
+  "size": 5804,
+  "sha256": "586d5e18efaaf0a5464d46ebd0ea7f414e14dcb097a5998fb42f31beef2170e7",
+  "preview_sha256": "8ecbb47f3bb50bf079bd4bea4bd9340c50ddd134ab58662ea8fec23d7b52b21f"
+}

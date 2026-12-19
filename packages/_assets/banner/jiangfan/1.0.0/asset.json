@@ -1,0 +1,13 @@
+{
+  "id": "jiangfan",
+  "kind": "banner",
+  "name": "江帆",
+  "summary": "一帆风顺",
+  "publisher": "eink-next",
+  "license": "",
+  "version": "1.0.0",
+  "file": "jiangfan.png",
+  "size": 3958,
+  "sha256": "c87867fac6acd0e720baceba4a46c3482a70ba7a6ea9f0683f907eefa17aa07f",
+  "preview_sha256": "ffab97a0569ce2da6232cf3590a108348d8147ca028e4c3a9b95326a282596f3"
+}

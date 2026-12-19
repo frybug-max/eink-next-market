@@ -1,0 +1,13 @@
+{
+  "id": "material-outlined",
+  "kind": "icons",
+  "name": "Material Symbols Outlined",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "file": "material-outlined.ttf",
+  "size": 7084,
+  "sha256": "4203b0f1025c9e8e01ccc9574293ab58c94341ae2f815d62e29997bf7e5ec834",
+  "preview_sha256": "139d6ab9e4be72cf588083b88e468773a7ec0f31935034eae15ba533072a9de0"
+}

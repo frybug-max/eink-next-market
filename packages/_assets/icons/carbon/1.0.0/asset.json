@@ -1,0 +1,13 @@
+{
+  "id": "carbon",
+  "kind": "icons",
+  "name": "Carbon (IBM)",
+  "summary": "22 个界面图标",
+  "publisher": "eink-next",
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "file": "carbon.ttf",
+  "size": 5688,
+  "sha256": "4a0a1baf41369db68e298e7aa35b51d7f0597cbe3c319fe3f84d6be1bb66eaf3",
+  "preview_sha256": "85f58c9cc016be5cc9e27a1ecfc1fe26798954069fdc19d0f85cd5d83dd5962d"
+}
