@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-19T04:36:49Z",
+  "generated": "2026-12-19T04:46:47Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -1322,7 +1322,7 @@
       "url": "packages/_assets/icons/ant/1.0.0/ant.ttf",
       "preview": {
         "image": "packages/_assets/icons/ant/1.0.0/preview.bin",
-        "sha256": "da16c102d7e536c9b59946aebf5aa3509ba54b0be76a2a4401a5bc0fd80cc0b4"
+        "sha256": "b768fb66d61efa5bcc576064d83eb78f4602bb77716168edd8e48c0c1b2bc912"
       }
     },
     {
@@ -1338,7 +1338,7 @@
       "url": "packages/_assets/icons/bootstrap/1.0.0/bootstrap.ttf",
       "preview": {
         "image": "packages/_assets/icons/bootstrap/1.0.0/preview.bin",
-        "sha256": "defb76b4bed59fc591061a45817c8fc57bdd1f2fd83e224dada37cd6c8460ed7"
+        "sha256": "4e9ad1ab0293332079a1dda737beaecb428e9ef64d5b4ebcd8d8740d58cd8415"
       }
     },
     {
@@ -1354,7 +1354,7 @@
       "url": "packages/_assets/icons/bootstrap-fill/1.0.0/bootstrap-fill.ttf",
       "preview": {
         "image": "packages/_assets/icons/bootstrap-fill/1.0.0/preview.bin",
-        "sha256": "63f9d356201614e5a3d2582fddb7a6b4f1200e6702357c9aa9745dda19d7cc4f"
+        "sha256": "2c120a62f3ddb4825025b97d4700bdeda4ac6e017e9a635f96bb2dc813afaa76"
       }
     },
     {
@@ -1370,7 +1370,7 @@
       "url": "packages/_assets/icons/carbon/1.0.0/carbon.ttf",
       "preview": {
         "image": "packages/_assets/icons/carbon/1.0.0/preview.bin",
-        "sha256": "85f58c9cc016be5cc9e27a1ecfc1fe26798954069fdc19d0f85cd5d83dd5962d"
+        "sha256": "7d757d87dcee44211e8bac33a1570a41083996f9cbee5028aba9e16e08eceb95"
       }
     },
     {
@@ -1386,7 +1386,7 @@
       "url": "packages/_assets/icons/feather/1.0.0/feather.ttf",
       "preview": {
         "image": "packages/_assets/icons/feather/1.0.0/preview.bin",
-        "sha256": "f25b6f970ded898d4ed96ed72e17f366354f045d0005c01d86a9ec660b7ddbe0"
+        "sha256": "a9a566173441e4e41b2a52b36db05401c11971b0e2aa8835fa87ff7a1f2745d3"
       }
     },
     {
@@ -1402,7 +1402,7 @@
       "url": "packages/_assets/icons/heroicons/1.0.0/heroicons.ttf",
       "preview": {
         "image": "packages/_assets/icons/heroicons/1.0.0/preview.bin",
-        "sha256": "904c2e17dd4816cd0ab45f975e52d587457017c005a73c1fb90de00c629fb8b4"
+        "sha256": "aeb03d58f13d823a80231a5b2c4d7d370fcc48359e07703bac59a4c752ae1c28"
       }
     },
     {
@@ -1418,7 +1418,7 @@
       "url": "packages/_assets/icons/hugeicons/1.0.0/hugeicons.ttf",
       "preview": {
         "image": "packages/_assets/icons/hugeicons/1.0.0/preview.bin",
-        "sha256": "1c87e859acbe4071e133d5c4f688ea8e519a60f5a9b93b07f120d8d534119949"
+        "sha256": "9c45e2ede202af3c97f7ce4725a9f66e4ec4125324c7a500111481bdc290e7a5"
       }
     },
     {
@@ -1434,7 +1434,7 @@
       "url": "packages/_assets/icons/iconoir/1.0.0/iconoir.ttf",
       "preview": {
         "image": "packages/_assets/icons/iconoir/1.0.0/preview.bin",
-        "sha256": "e7f54c5ac99a200adab035a2955823f644c38adec224d567998c8f4d62efe0c7"
+        "sha256": "b46970f9ebbe24b4772b67fea10b6f2ec9be642781a8997d9bed9122e0d303f1"
       }
     },
     {
@@ -1450,7 +1450,7 @@
       "url": "packages/_assets/icons/iconpark/1.0.0/iconpark.ttf",
       "preview": {
         "image": "packages/_assets/icons/iconpark/1.0.0/preview.bin",
-        "sha256": "76bf4e74bfd6cd5239e5e9ade6a3c84a524545e7d6ec0d009a00b3e96f957897"
+        "sha256": "72f815a3cd5c0387c532575cbbbf530f9d8a42007d596f6cefc9b1ac3b0b9a8e"
       }
     },
     {
@@ -1466,7 +1466,7 @@
       "url": "packages/_assets/icons/ionicons/1.0.0/ionicons.ttf",
       "preview": {
         "image": "packages/_assets/icons/ionicons/1.0.0/preview.bin",
-        "sha256": "8b349bafec1a77825ded810121847d6ecb0357a25fbfd43c3c8ae85ce820f1fc"
+        "sha256": "0695a880dc3196fba786f0cd24684c59b004579b54ba3be7f70c80a59089b7e5"
       }
     },
     {
@@ -1482,7 +1482,7 @@
       "url": "packages/_assets/icons/material-filled/1.0.0/material-filled.ttf",
       "preview": {
         "image": "packages/_assets/icons/material-filled/1.0.0/preview.bin",
-        "sha256": "3c9ae9b14c16ab5882874008d869ee641d0913166d14e5fb07e6b0b68d14b065"
+        "sha256": "8bd1d7398a873736db74fdfa4c8d4eb7caf2b21e1c5fb8e040207d5678992feb"
       }
     },
     {
@@ -1498,7 +1498,7 @@
       "url": "packages/_assets/icons/material-outlined/1.0.0/material-outlined.ttf",
       "preview": {
         "image": "packages/_assets/icons/material-outlined/1.0.0/preview.bin",
-        "sha256": "139d6ab9e4be72cf588083b88e468773a7ec0f31935034eae15ba533072a9de0"
+        "sha256": "d9e723d72ddea096ec1f1c8085bdc7d5503dbe0fd5082dcdc22646421e894c3e"
       }
     },
     {
@@ -1514,7 +1514,7 @@
       "url": "packages/_assets/icons/material-sharp/1.0.0/material-sharp.ttf",
       "preview": {
         "image": "packages/_assets/icons/material-sharp/1.0.0/preview.bin",
-        "sha256": "634dcb452220e381d899ade42ade7e2a75c815f9a7c918910d3fad48451f3f20"
+        "sha256": "c752c7066f1363c2b730a73f28a7dcd0bc5177179cdd600168f68396c1d3b8b9"
       }
     },
     {
@@ -1530,7 +1530,7 @@
       "url": "packages/_assets/icons/mingcute/1.0.0/mingcute.ttf",
       "preview": {
         "image": "packages/_assets/icons/mingcute/1.0.0/preview.bin",
-        "sha256": "523f63467c175ff9c67fd4c305cda23275f18d69a12c7d55f788b891de462a34"
+        "sha256": "6b15c49c7f56d3f8e1a86022a68f29eedf62317bbd45af35ae9bd1208cc95fd7"
       }
     },
     {
@@ -1546,7 +1546,7 @@
       "url": "packages/_assets/icons/phosphor/1.0.0/phosphor.ttf",
       "preview": {
         "image": "packages/_assets/icons/phosphor/1.0.0/preview.bin",
-        "sha256": "e29db71dc23c047a4192ba1641e6f4320e66a4b797d98510c01a8ee0674ceb36"
+        "sha256": "dc7136f5856783aa80fa3a83325eb650bd567b1085d20dfae4347ff12b965131"
       }
     },
     {
@@ -1562,7 +1562,7 @@
       "url": "packages/_assets/icons/phosphor-bold/1.0.0/phosphor-bold.ttf",
       "preview": {
         "image": "packages/_assets/icons/phosphor-bold/1.0.0/preview.bin",
-        "sha256": "014130112a9503acd613155dc607e30300e3417e3ba805625f77e52ff463518d"
+        "sha256": "69b892484aebc20ec70df44800696727aa96a113837ed0aa5f9d42a4ba077d59"
       }
     },
     {
@@ -1578,7 +1578,7 @@
       "url": "packages/_assets/icons/phosphor-duotone/1.0.0/phosphor-duotone.ttf",
       "preview": {
         "image": "packages/_assets/icons/phosphor-duotone/1.0.0/preview.bin",
-        "sha256": "4baf9de8edddd0276eb1aafed54ec3100e1e2a0a11f23f5954446423c9a254c5"
+        "sha256": "9e0f891814e82c634e29114aaf431b62fe9bae6f790ce5026af9ce11e3000ad7"
       }
     },
     {
@@ -1594,7 +1594,7 @@
       "url": "packages/_assets/icons/phosphor-fill/1.0.0/phosphor-fill.ttf",
       "preview": {
         "image": "packages/_assets/icons/phosphor-fill/1.0.0/preview.bin",
-        "sha256": "1391db0dcd984e5c19b9bba1cf1575f3a2d15277dfed91e25769fb8836fcdb29"
+        "sha256": "1de50ee4a509a106c799ba76317f027f7115030fedf966f404105b38f0cc0133"
       }
     },
     {
@@ -1610,7 +1610,7 @@
       "url": "packages/_assets/icons/phosphor-light/1.0.0/phosphor-light.ttf",
       "preview": {
         "image": "packages/_assets/icons/phosphor-light/1.0.0/preview.bin",
-        "sha256": "0cec4dcfe875d1b2762c604a33b20df5f15e69a0432a9d293e6c400343f4832a"
+        "sha256": "642528d23e61146a7c8c335d2faa788d5ee4b7162ad3107b4f2e909b09e4f0f9"
       }
     },
     {
@@ -1626,7 +1626,7 @@
       "url": "packages/_assets/icons/pixelarticons/1.0.0/pixelarticons.ttf",
       "preview": {
         "image": "packages/_assets/icons/pixelarticons/1.0.0/preview.bin",
-        "sha256": "e3cbc00a5239d879f91338d23c5afd5c54ab1c12c923d37f2e257bf54a2bbf85"
+        "sha256": "1874c0e6647b06c76c42947f2bbe7d7dc5c35bd5b0fe54e28f1be27aafa15f36"
       }
     },
     {
@@ -1642,7 +1642,7 @@
       "url": "packages/_assets/icons/remix/1.0.0/remix.ttf",
       "preview": {
         "image": "packages/_assets/icons/remix/1.0.0/preview.bin",
-        "sha256": "b3ddac16c86b7f25a77ff497e984c194910cacbd20ba351d31340850a6ceda03"
+        "sha256": "12da1ca8046d434bbae5c872b5ec38a9b38b68237d94eb859a6ce392ab67dcd8"
       }
     },
     {
@@ -1658,7 +1658,7 @@
       "url": "packages/_assets/icons/solar/1.0.0/solar.ttf",
       "preview": {
         "image": "packages/_assets/icons/solar/1.0.0/preview.bin",
-        "sha256": "9337e6529a0159e217130108bbcbbfbb3510949aab0f4fbe5ab8300d416635a0"
+        "sha256": "68be5dfc6e2f96c814d25ce03d99fd8bc3681055fa57fe41c0079db4e2492f70"
       }
     },
     {
@@ -1674,7 +1674,7 @@
       "url": "packages/_assets/icons/tabler/1.0.0/tabler.ttf",
       "preview": {
         "image": "packages/_assets/icons/tabler/1.0.0/preview.bin",
-        "sha256": "833ecf2ec5a108816ac487682d853c4a85dfe67d1e807bf1fa4f10303186ec2a"
+        "sha256": "febd04458a6fdec953126e5cee892c2f974b58769a1fac10d387fa450d5c0be1"
       }
     },
     {
@@ -1690,7 +1690,7 @@
       "url": "packages/_assets/icons/tdesign/1.0.0/tdesign.ttf",
       "preview": {
         "image": "packages/_assets/icons/tdesign/1.0.0/preview.bin",
-        "sha256": "a24e9e3d228602b84733e671e2c3bf52b5c4c992fac1c3c461ccf7c8635cdd15"
+        "sha256": "deab94fc06ebf61e6fbcbb9f1d1088f93765efad618eddd5a3c1fc86e1ec7cb8"
       }
     },
     {
