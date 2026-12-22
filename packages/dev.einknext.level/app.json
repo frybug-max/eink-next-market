@@ -1,0 +1,9 @@
+{
+  "id": "dev.einknext.level",
+  "name": "水平仪",
+  "summary": "用加速度计看设备倾斜了多少度",
+  "description": "显示前后、左右倾斜的角度和设备怎么拿着，每秒更新。只在点「开始」后打开加速度计，停止或离开就关掉。示例：ABI 1.14 的加速度计。",
+  "publisher": "eink-next",
+  "category": "工具",
+  "channel": "community"
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-19T04:46:47Z",
+  "generated": "2026-12-22T10:50:01Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -724,6 +724,42 @@
           },
           "icon": {
             "symbol": "casino"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dev.einknext.level",
+      "name": "水平仪",
+      "summary": "用加速度计看设备倾斜了多少度",
+      "description": "显示前后、左右倾斜的角度和设备怎么拿着，每秒更新。只在点「开始」后打开加速度计，停止或离开就关掉。示例：ABI 1.14 的加速度计。",
+      "publisher": "eink-next",
+      "category": "工具",
+      "channel": "community",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "target": "lua",
+          "abi": {
+            "major": 1,
+            "minor": 14
+          },
+          "boards": [
+            "*"
+          ],
+          "size": 2596,
+          "sha256": "feea9a4795fcf3252d975820185df80d310296cd36bf0924e1b994353a38a13c",
+          "permissions": [
+            "acceleration",
+            "private_storage"
+          ],
+          "url": "packages/dev.einknext.level/1.0.0/lua.lua",
+          "manifest": "packages/dev.einknext.level/1.0.0/lua.manifest.json",
+          "signature": "packages/dev.einknext.level/1.0.0/lua.manifest.sig",
+          "published": "2026-12-22",
+          "notes": "首个版本：用加速度计看设备倾斜的角度和拿法；只在点「开始」后打开加速度计。需要 ABI 1.14（固件 08bc8e6 及以后）。",
+          "icon": {
+            "symbol": "explore"
           }
         }
       ]

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.level",
+  "name": "水平仪",
+  "version": "1.0.0",
+  "abi": {
+    "major": 1,
+    "minor": 14
+  },
+  "target": "lua",
+  "boards": [
+    "*"
+  ],
+  "entry": "app_main",
+  "size": 2596,
+  "sha256": "feea9a4795fcf3252d975820185df80d310296cd36bf0924e1b994353a38a13c",
+  "permissions": [
+    "acceleration",
+    "private_storage"
+  ],
+  "category": "工具",
+  "icon": {
+    "symbol": "explore"
+  }
+}
