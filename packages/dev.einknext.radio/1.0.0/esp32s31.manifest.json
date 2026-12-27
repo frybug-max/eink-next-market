@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.radio",
+  "name": "收音机",
+  "version": "1.0.0",
+  "abi": {
+    "major": 1,
+    "minor": 16
+  },
+  "target": "esp32s31",
+  "boards": [
+    "metalio-470"
+  ],
+  "entry": "app_main",
+  "size": 356716,
+  "sha256": "1f947fcde3775f13ff861d404eb90e2ed21f844ac23aa08ba998369c45bcb943",
+  "permissions": [
+    "audio",
+    "background",
+    "keys",
+    "network",
+    "private_storage",
+    "shared_files"
+  ],
+  "keys": [
+    "next",
+    "previous",
+    "volume_down",
+    "volume_up"
+  ],
+  "category": "生活",
+  "icon": {
+    "image": "icon.bin",
+    "sha256": "2b18efa47f2cbf9f8cf68b0ca8754394d84a0b1207959c0cb2c81373415f77b1"
+  },
+  "widgets": [
+    {
+      "id": "last",
+      "name": "上次收听",
+      "sizes": [
+        "2x1",
+        "4x1"
+      ],
+      "open": "play",
+      "styles": [
+        {
+          "id": "badge",
+          "name": "徽标",
+          "layout": {
+            "2x1": {
+              "kind": "media",
+              "image": "{badge}",
+              "title": "{name}",
+              "body": "{place}"
+            },
+            "4x1": {
+              "kind": "media",
+              "image": "{badge}",
+              "title": "{name}",
+              "body": "{place}",
+              "note": "{listened}"
+            }
+          }
+        },
+        {
+          "id": "plain",
+          "name": "简洁",
+          "layout": {
+            "2x1": {
+              "kind": "text",
+              "title": "{name}",
+              "body": "{place}"
+            },
+            "4x1": {
+              "kind": "text",
+              "title": "{name}",
+              "body": "{place}",
+              "note": "{listened}"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-22T10:50:01Z",
+  "generated": "2026-12-27T05:40:06Z",
   "apps": [
     {
       "id": "dev.einknext.hello",
@@ -1144,6 +1144,63 @@
           "notes": "首个版本：黑白 GB 模拟器，视频窗口 60 帧，双指按键，游戏声音，卡带存档",
           "icon": {
             "symbol": "sports_esports"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dev.einknext.radio",
+      "name": "收音机",
+      "summary": "官方网络收音机：国内外电台、后台播放、定时关闭、录音",
+      "description": "一千六百多个国内电台，每一个都用这台收音机试播过才收进来，按类型、地区、热度找；世界电台在线查 Radio Browser 公开目录，按类型、国家或台名。收听页有六个预设键和可以左右拨的调谐尺，尺上是收藏的台，首尾相接。退出应用后继续播，边听边看书，控制中心可以暂停和停止。断线自动重连，同一个台有两个地址时自动换。定时关闭（15–90 分钟，最后十秒渐弱）、静听大时钟、录音（保存到 /Music/收音机，音乐应用能播）、收藏分组和拖动排序、添加自己的电台地址（MP3、AAC、m3u8）。首页小组件「上次收听」点一下接着播。翻页键换台，音量键调音量。需要 Wi-Fi 和固件 ABI 1.16。",
+      "publisher": "eink-next",
+      "category": "生活",
+      "channel": "official",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "target": "esp32s31",
+          "abi": {
+            "major": 1,
+            "minor": 16
+          },
+          "boards": [
+            "metalio-470"
+          ],
+          "size": 356716,
+          "sha256": "1f947fcde3775f13ff861d404eb90e2ed21f844ac23aa08ba998369c45bcb943",
+          "permissions": [
+            "audio",
+            "background",
+            "keys",
+            "network",
+            "private_storage",
+            "shared_files"
+          ],
+          "url": "packages/dev.einknext.radio/1.0.0/esp32s31.elf",
+          "manifest": "packages/dev.einknext.radio/1.0.0/shot3.bin",
+          "signature": "packages/dev.einknext.radio/1.0.0/esp32s31.manifest.sig",
+          "entitlements": "packages/dev.einknext.radio/1.0.0/esp32s31.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.radio/1.0.0/esp32s31.entitlements.sig",
+          "published": "2026-12-27",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.radio/1.0.0/shot1.bin",
+              "sha256": "a83f3f698c271281f72bb93260d35707aa9598c41d954bc05cd0ab8b99d6ae79"
+            },
+            {
+              "image": "packages/dev.einknext.radio/1.0.0/shot2.bin",
+              "sha256": "85bea11d72f420f0b39c66c97eac21144544b502d89da995035968e1d6d567b8"
+            },
+            {
+              "image": "packages/dev.einknext.radio/1.0.0/shot3.bin",
+              "sha256": "2bfe8e26d85c6b46e1b14b0a4be3b6c3ac0c4c74b29a730052eabc32616df8f4"
+            }
+          ],
+          "notes": "第一版：1691 个试播过的国内台、世界台、后台播放、定时关闭、录音、静听大时钟",
+          "icon": {
+            "image": "packages/dev.einknext.radio/1.0.0/icon.bin",
+            "sha256": "2b18efa47f2cbf9f8cf68b0ca8754394d84a0b1207959c0cb2c81373415f77b1"
           }
         }
       ]
