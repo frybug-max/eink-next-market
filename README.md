@@ -13,3 +13,10 @@ capabilities such as follow mode or shared files) carry the market key (id
 `43b92ad48e3cfbcf`). Devices refuse unsigned or mismatching files unless the user enables
 "Allow unknown sources", and grant restricted capabilities only through entitlements (or
 developer mode).
+
+## web/
+
+The web 墨伴 (the companion app in a phone's or computer's browser, opened from the device itself). `latest.json`
+names the newest build with the SHA-256 of its large files; `<build>/` holds that build, the large files gzipped
+(`.gz`), which the device's page unpacks and checks. Phones fetch it from here when they are online, else from the
+device's card (`eink-next/web/`). A build already on devices stays here.
