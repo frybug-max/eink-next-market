@@ -1,8 +1,63 @@
 {
   "schemaVersion": 1,
   "name": "eink-next development market",
-  "generated": "2026-12-27T05:40:06Z",
+  "generated": "2026-12-29T02:22:12Z",
   "apps": [
+    {
+      "id": "dev.einknext.bookstore",
+      "name": "书源",
+      "summary": "找书、下书，直接放进书架",
+      "description": "公版书库（古腾堡、Unglue.it）和自己的 OPDS 书库（Calibre、Calibre-Web），搜到就下，直接进书架，离开应用也不会中断；也可以登录自己的 Z-Library 账号找书（仅为预览书籍使用，请购买实体书支持正版）。能单独选择走不走代理。按主页键退出。需要 Wi-Fi 和固件 ABI 1.17。",
+      "publisher": "eink-next",
+      "category": "阅读",
+      "channel": "official",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "target": "esp32s31",
+          "abi": {
+            "major": 1,
+            "minor": 17
+          },
+          "boards": [
+            "metalio-470"
+          ],
+          "size": 91472,
+          "sha256": "9f4970f9d43555102aa79f43ec61a5e87d9bf3d1c85b51d2345b754beaea47ab",
+          "permissions": [
+            "keys",
+            "network",
+            "private_storage",
+            "shared_files"
+          ],
+          "url": "packages/dev.einknext.bookstore/1.0.0/esp32s31.elf",
+          "manifest": "packages/dev.einknext.bookstore/1.0.0/esp32s31.manifest.json",
+          "signature": "packages/dev.einknext.bookstore/1.0.0/esp32s31.manifest.sig",
+          "entitlements": "packages/dev.einknext.bookstore/1.0.0/esp32s31.entitlements.json",
+          "entitlementsSignature": "packages/dev.einknext.bookstore/1.0.0/esp32s31.entitlements.sig",
+          "published": "2026-12-29",
+          "screenshots": [
+            {
+              "image": "packages/dev.einknext.bookstore/1.0.0/shot1.bin",
+              "sha256": "037a9a478b9782327fb27113d38d921e88e2f25b6b0c1f66d0dba153d7cadb73"
+            },
+            {
+              "image": "packages/dev.einknext.bookstore/1.0.0/shot2.bin",
+              "sha256": "c1f69cc05a5182ff0e677b43dcb108a8663135227a18d67f07dfce435befe7b9"
+            },
+            {
+              "image": "packages/dev.einknext.bookstore/1.0.0/shot3.bin",
+              "sha256": "45825a0c635c362cf54b36a7782e9fb82cb6462f7bb7a3b6ad0bdf9cbff1979b"
+            }
+          ],
+          "notes": "第一个版本：精选书库、自己的 OPDS 书源、Z-Library；下载在后台进行；能单独选择走不走代理",
+          "icon": {
+            "image": "packages/dev.einknext.bookstore/1.0.0/icon.bin",
+            "sha256": "b5870e1090ef1a99fdb7933133d7f1bbf924667e30c4af5a24fcc25fc34465ca"
+          }
+        }
+      ]
+    },
     {
       "id": "dev.einknext.hello",
       "name": "Hello Folio",
@@ -45,7 +100,7 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.hello/1.5.0/esp32s3.elf",
-          "manifest": "packages/dev.einknext.hello/1.5.0/shot1.bin",
+          "manifest": "packages/dev.einknext.hello/1.5.0/esp32s3.manifest.json",
           "signature": "packages/dev.einknext.hello/1.5.0/esp32s3.manifest.sig",
           "entitlements": "packages/dev.einknext.hello/1.5.0/esp32s3.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.hello/1.5.0/esp32s3.entitlements.sig",
@@ -82,7 +137,7 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.hello/1.5.0/esp32s31.elf",
-          "manifest": "packages/dev.einknext.hello/1.5.0/shot1.bin",
+          "manifest": "packages/dev.einknext.hello/1.5.0/esp32s31.manifest.json",
           "signature": "packages/dev.einknext.hello/1.5.0/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.hello/1.5.0/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.hello/1.5.0/esp32s31.entitlements.sig",
@@ -119,7 +174,7 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.hello/1.5.0/wasm32.wasm",
-          "manifest": "packages/dev.einknext.hello/1.5.0/shot1.bin",
+          "manifest": "packages/dev.einknext.hello/1.5.0/wasm32.manifest.json",
           "signature": "packages/dev.einknext.hello/1.5.0/wasm32.manifest.sig",
           "entitlements": "packages/dev.einknext.hello/1.5.0/wasm32.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.hello/1.5.0/wasm32.entitlements.sig",
@@ -488,7 +543,7 @@
             "private_storage"
           ],
           "url": "packages/dev.einknext.inktower/1.0.1/wasm32.wasm",
-          "manifest": "packages/dev.einknext.inktower/1.0.1/shot2.bin",
+          "manifest": "packages/dev.einknext.inktower/1.0.1/wasm32.manifest.json",
           "signature": "packages/dev.einknext.inktower/1.0.1/wasm32.manifest.sig",
           "entitlements": "packages/dev.einknext.inktower/1.0.1/wasm32.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.inktower/1.0.1/wasm32.entitlements.sig",
@@ -528,7 +583,7 @@
             "private_storage"
           ],
           "url": "packages/dev.einknext.inktower/1.0.0/wasm32.wasm",
-          "manifest": "packages/dev.einknext.inktower/1.0.0/shot2.bin",
+          "manifest": "packages/dev.einknext.inktower/1.0.0/wasm32.manifest.json",
           "signature": "packages/dev.einknext.inktower/1.0.0/wasm32.manifest.sig",
           "entitlements": "packages/dev.einknext.inktower/1.0.0/wasm32.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.inktower/1.0.0/wasm32.entitlements.sig",
@@ -580,7 +635,7 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.jokercards/1.0.3/wasm32.wasm",
-          "manifest": "packages/dev.einknext.jokercards/1.0.3/shot2.bin",
+          "manifest": "packages/dev.einknext.jokercards/1.0.3/wasm32.manifest.json",
           "signature": "packages/dev.einknext.jokercards/1.0.3/wasm32.manifest.sig",
           "entitlements": "packages/dev.einknext.jokercards/1.0.3/wasm32.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.jokercards/1.0.3/wasm32.entitlements.sig",
@@ -621,7 +676,7 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.jokercards/1.0.2/wasm32.wasm",
-          "manifest": "packages/dev.einknext.jokercards/1.0.2/shot2.bin",
+          "manifest": "packages/dev.einknext.jokercards/1.0.2/wasm32.manifest.json",
           "signature": "packages/dev.einknext.jokercards/1.0.2/wasm32.manifest.sig",
           "entitlements": "packages/dev.einknext.jokercards/1.0.2/wasm32.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.jokercards/1.0.2/wasm32.entitlements.sig",
@@ -662,7 +717,7 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.jokercards/1.0.1/wasm32.wasm",
-          "manifest": "packages/dev.einknext.jokercards/1.0.1/shot2.bin",
+          "manifest": "packages/dev.einknext.jokercards/1.0.1/wasm32.manifest.json",
           "signature": "packages/dev.einknext.jokercards/1.0.1/wasm32.manifest.sig",
           "entitlements": "packages/dev.einknext.jokercards/1.0.1/wasm32.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.jokercards/1.0.1/wasm32.entitlements.sig",
@@ -703,7 +758,7 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.jokercards/1.0.0/wasm32.wasm",
-          "manifest": "packages/dev.einknext.jokercards/1.0.0/shot2.bin",
+          "manifest": "packages/dev.einknext.jokercards/1.0.0/wasm32.manifest.json",
           "signature": "packages/dev.einknext.jokercards/1.0.0/wasm32.manifest.sig",
           "entitlements": "packages/dev.einknext.jokercards/1.0.0/wasm32.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.jokercards/1.0.0/wasm32.entitlements.sig",
@@ -804,7 +859,7 @@
             "shared_files"
           ],
           "url": "packages/dev.einknext.music/2.3.0/esp32s3.elf",
-          "manifest": "packages/dev.einknext.music/2.3.0/shot1.bin",
+          "manifest": "packages/dev.einknext.music/2.3.0/esp32s3.manifest.json",
           "signature": "packages/dev.einknext.music/2.3.0/esp32s3.manifest.sig",
           "entitlements": "packages/dev.einknext.music/2.3.0/esp32s3.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.music/2.3.0/esp32s3.entitlements.sig",
@@ -839,7 +894,7 @@
             "shared_files"
           ],
           "url": "packages/dev.einknext.music/2.3.0/esp32s31.elf",
-          "manifest": "packages/dev.einknext.music/2.3.0/shot1.bin",
+          "manifest": "packages/dev.einknext.music/2.3.0/esp32s31.manifest.json",
           "signature": "packages/dev.einknext.music/2.3.0/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.music/2.3.0/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.music/2.3.0/esp32s31.entitlements.sig",
@@ -874,7 +929,7 @@
             "shared_files"
           ],
           "url": "packages/dev.einknext.music/2.1.1/esp32s3.elf",
-          "manifest": "packages/dev.einknext.music/2.1.1/shot1.bin",
+          "manifest": "packages/dev.einknext.music/2.1.1/esp32s3.manifest.json",
           "signature": "packages/dev.einknext.music/2.1.1/esp32s3.manifest.sig",
           "entitlements": "packages/dev.einknext.music/2.1.1/esp32s3.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.music/2.1.1/esp32s3.entitlements.sig",
@@ -908,7 +963,7 @@
             "shared_files"
           ],
           "url": "packages/dev.einknext.music/2.1.1/esp32s31.elf",
-          "manifest": "packages/dev.einknext.music/2.1.1/shot1.bin",
+          "manifest": "packages/dev.einknext.music/2.1.1/esp32s31.manifest.json",
           "signature": "packages/dev.einknext.music/2.1.1/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.music/2.1.1/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.music/2.1.1/esp32s31.entitlements.sig",
@@ -1024,7 +1079,7 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.nextboy/1.4.0/esp32s31.elf",
-          "manifest": "packages/dev.einknext.nextboy/1.4.0/shot2.bin",
+          "manifest": "packages/dev.einknext.nextboy/1.4.0/esp32s31.manifest.json",
           "signature": "packages/dev.einknext.nextboy/1.4.0/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.nextboy/1.4.0/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.nextboy/1.4.0/esp32s31.entitlements.sig",
@@ -1066,7 +1121,7 @@
             "vibration"
           ],
           "url": "packages/dev.einknext.nextboy/1.3.0/esp32s31.elf",
-          "manifest": "packages/dev.einknext.nextboy/1.3.0/shot2.bin",
+          "manifest": "packages/dev.einknext.nextboy/1.3.0/esp32s31.manifest.json",
           "signature": "packages/dev.einknext.nextboy/1.3.0/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.nextboy/1.3.0/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.nextboy/1.3.0/esp32s31.entitlements.sig",
@@ -1178,7 +1233,7 @@
             "shared_files"
           ],
           "url": "packages/dev.einknext.radio/1.0.0/esp32s31.elf",
-          "manifest": "packages/dev.einknext.radio/1.0.0/shot3.bin",
+          "manifest": "packages/dev.einknext.radio/1.0.0/esp32s31.manifest.json",
           "signature": "packages/dev.einknext.radio/1.0.0/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.radio/1.0.0/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.radio/1.0.0/esp32s31.entitlements.sig",
@@ -1242,7 +1297,7 @@
             "display_follow"
           ],
           "url": "packages/dev.einknext.sketch/1.3.0/esp32s31.elf",
-          "manifest": "packages/dev.einknext.sketch/1.3.0/shot1.bin",
+          "manifest": "packages/dev.einknext.sketch/1.3.0/esp32s31.manifest.json",
           "signature": "packages/dev.einknext.sketch/1.3.0/esp32s31.manifest.sig",
           "entitlements": "packages/dev.einknext.sketch/1.3.0/esp32s31.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.sketch/1.3.0/esp32s31.entitlements.sig",
@@ -1273,7 +1328,7 @@
             "display_follow"
           ],
           "url": "packages/dev.einknext.sketch/1.3.0/wasm32.wasm",
-          "manifest": "packages/dev.einknext.sketch/1.3.0/shot1.bin",
+          "manifest": "packages/dev.einknext.sketch/1.3.0/wasm32.manifest.json",
           "signature": "packages/dev.einknext.sketch/1.3.0/wasm32.manifest.sig",
           "entitlements": "packages/dev.einknext.sketch/1.3.0/wasm32.entitlements.json",
           "entitlementsSignature": "packages/dev.einknext.sketch/1.3.0/wasm32.entitlements.sig",

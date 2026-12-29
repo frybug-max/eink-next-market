@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "dev.einknext.bookstore",
+  "name": "书源",
+  "version": "1.0.0",
+  "abi": {
+    "major": 1,
+    "minor": 17
+  },
+  "target": "esp32s31",
+  "boards": [
+    "metalio-470"
+  ],
+  "entry": "app_main",
+  "size": 91472,
+  "sha256": "9f4970f9d43555102aa79f43ec61a5e87d9bf3d1c85b51d2345b754beaea47ab",
+  "permissions": [
+    "keys",
+    "network",
+    "private_storage",
+    "shared_files"
+  ],
+  "keys": [
+    "home",
+    "next",
+    "previous",
+    "volume_down",
+    "volume_up"
+  ],
+  "category": "阅读",
+  "icon": {
+    "image": "icon.bin",
+    "sha256": "b5870e1090ef1a99fdb7933133d7f1bbf924667e30c4af5a24fcc25fc34465ca"
+  }
+}

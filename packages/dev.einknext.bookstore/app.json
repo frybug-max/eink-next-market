@@ -1,0 +1,9 @@
+{
+  "id": "dev.einknext.bookstore",
+  "name": "书源",
+  "summary": "找书、下书，直接放进书架",
+  "description": "公版书库（古腾堡、Unglue.it）和自己的 OPDS 书库（Calibre、Calibre-Web），搜到就下，直接进书架，离开应用也不会中断；也可以登录自己的 Z-Library 账号找书（仅为预览书籍使用，请购买实体书支持正版）。能单独选择走不走代理。按主页键退出。需要 Wi-Fi 和固件 ABI 1.17。",
+  "publisher": "eink-next",
+  "category": "阅读",
+  "channel": "official"
+}
