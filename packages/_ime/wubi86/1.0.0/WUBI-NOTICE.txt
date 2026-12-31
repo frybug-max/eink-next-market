@@ -1,0 +1,41 @@
+wubi86.bin — the system keyboard's Wubi 86 table
+=================================================
+
+Built by tools/ime/build_wubi_dict.py from wubi-haifeng86.UTF-8 (the Haifeng Wubi 86 table,
+as packaged by ibus-table-chinese, github.com/mike-fabian/ibus-table-chinese, whose table header says LICENSE = 0BSD): GB2312 characters with all
+their codes and the 16 000 most used phrases.
+
+The table's license (BSD-3-Clause) follows. Its README also asks (in Chinese) that it not be
+used in commercial programs without permission: see the note at the end.
+
+Copyright (c) 2010, SUN Haifeng (孙海峰)
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright notice,
+this list of conditions and the following disclaimer in the documentation
+and/or other materials provided with the distribution.
+* Neither the name of the "SunHaifeng.NET(海峰别墅)" nor the names of its contributors
+may be used to endorse or promote products derived from this software
+without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE REGENTS AND CONTRIBUTORS ''AS IS'' AND ANY
+EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+Note from the table's README (海峰, 2005-8-24): "以上开源码表是《五笔爱好者论坛》上的几十位网友和
+深圳大学中文系的几十位同学集体合作的结晶，在未经授权的情况下，不得用于任何商业程序中。"
+Check this before shipping the firmware commercially.
